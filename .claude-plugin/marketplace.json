@@ -1,11 +1,18 @@
 {
   "name": "rossk-tools",
-  "owner": { "name": "rossk-git" },
+  "owner": {
+    "name": "rossk-git"
+  },
   "plugins": [
     {
       "name": "plugin-scout",
       "source": "./plugin-scout",
       "description": "On every prompt, suggests which of your installed plugins/skills fit the request."
+    },
+    {
+      "name": "env-parity",
+      "source": "./env-parity",
+      "description": "Daily check that cloud and local Claude sessions have the same plugins, MCP servers, connectors, skills and tools."
     }
   ]
 }
