@@ -6,7 +6,7 @@
 # model's live tool list (incl. claude.ai connectors) gets captured too.
 set -euo pipefail
 CLAUDE="$(command -v claude || true)"
-DATA="${PARITY_DATA_DIR:-$HOME/.claude/parity-data}"
+DATA="${PARITY_DATA_DIR:-$HOME/.env-parity}"
 LABEL="com.env-parity.check"
 LOG="$HOME/.claude/parity-check.log"
 HOUR="${PARITY_HOUR:-9}"; MIN="${PARITY_MIN:-17}"
@@ -14,7 +14,7 @@ HOUR="${PARITY_HOUR:-9}"; MIN="${PARITY_MIN:-17}"
 [ -n "$CLAUDE" ] || { echo "claude not on PATH"; exit 1; }
 mkdir -p "$DATA"
 
-ALLOWED='Bash(python3:*) Bash(git:*) Write(.parity-tools.txt)'
+ALLOWED='Bash(bash:*) Edit(.parity-tools.txt)'
 RUN="cd '$DATA' && PATH='$PATH' '$CLAUDE' -p '/env-parity:parity-check' --allowedTools '$ALLOWED' >> '$LOG' 2>&1"
 
 if [[ "$(uname)" == "Darwin" ]]; then

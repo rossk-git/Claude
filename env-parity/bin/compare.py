@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent  # plugin root
-DEFAULT_DATA = Path(os.environ.get("PARITY_DATA_DIR", Path.home() / ".claude" / "parity-data"))
+DEFAULT_DATA = Path(os.environ.get("PARITY_DATA_DIR", Path.home() / ".env-parity"))
 
 
 def ignored(item, patterns):

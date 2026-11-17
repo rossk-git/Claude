@@ -50,5 +50,5 @@ names are normalized so `mcp__Gmail__x` (cloud) == `mcp__claude_ai_Gmail__x` (lo
 - **⚠️ heads up**: version mismatch, MCP authed in one env but not the other,
   a snapshot older than 3 days (scheduled run probably broke), snapshot errors.
 
-env vars: `PARITY_DATA_DIR` (default `~/.claude/parity-data`), `PARITY_REPO_URL`,
+env vars: `PARITY_DATA_DIR` (default `~/.env-parity`), `PARITY_REPO_URL`,
 `PARITY_ENV_NAME`.
