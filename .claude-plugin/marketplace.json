@@ -1,0 +1,11 @@
+{
+  "name": "rossk-tools",
+  "owner": { "name": "rossk-git" },
+  "plugins": [
+    {
+      "name": "plugin-scout",
+      "source": "./plugin-scout",
+      "description": "On every prompt, suggests which of your installed plugins/skills fit the request."
+    }
+  ]
+}
