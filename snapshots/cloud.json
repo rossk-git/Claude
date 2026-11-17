@@ -1,0 +1,483 @@
+{
+  "agents": [
+    "claude-bridge:browser-runner"
+  ],
+  "claude_version": "2.1.326 (Claude Code)",
+  "cli": {
+    "bun": "1.4.4",
+    "docker": "Docker version 29.9.2, build a82e528",
+    "gh": "gh version 2.89.0 (2026-03-26)",
+    "git": "git version 2.43.0",
+    "jq": "jq-1.7",
+    "node": "v22.23.4",
+    "npm": "10.9.9",
+    "npx": "10.9.9",
+    "python3": "Python 3.13.18",
+    "rg": "ripgrep 14.1.0",
+    "uv": "uv 0.11.32 (x86_64-unknown-linux-gnu)"
+  },
+  "errors": [],
+  "hooks": [],
+  "kind": "cloud",
+  "mcp_servers": {
+    "plugin_claude_bridge_chrome_devtools": {
+      "raw_name": "plugin:claude-bridge:chrome-devtools",
+      "status": "connected"
+    },
+    "plugin_desktop_commander_desktop_commander": {
+      "raw_name": "plugin:desktop-commander:desktop-commander",
+      "status": "failed"
+    },
+    "plugin_github_github": {
+      "raw_name": "plugin:github:github",
+      "status": "needs_auth"
+    },
+    "plugin_playwright_playwright": {
+      "raw_name": "plugin:playwright:playwright",
+      "status": "connected"
+    },
+    "plugin_product_management_amplitude": {
+      "raw_name": "plugin:product-management:amplitude",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_amplitude_eu": {
+      "raw_name": "plugin:product-management:amplitude-eu",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_asana": {
+      "raw_name": "plugin:product-management:asana",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_atlassian": {
+      "raw_name": "plugin:product-management:atlassian",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_clickup": {
+      "raw_name": "plugin:product-management:clickup",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_figma": {
+      "raw_name": "plugin:product-management:figma",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_fireflies": {
+      "raw_name": "plugin:product-management:fireflies",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_gmail": {
+      "raw_name": "plugin:product-management:gmail",
+      "status": "failed"
+    },
+    "plugin_product_management_google_calendar": {
+      "raw_name": "plugin:product-management:google calendar",
+      "status": "failed"
+    },
+    "plugin_product_management_intercom": {
+      "raw_name": "plugin:product-management:intercom",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_linear": {
+      "raw_name": "plugin:product-management:linear",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_monday": {
+      "raw_name": "plugin:product-management:monday",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_notion": {
+      "raw_name": "plugin:product-management:notion",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_pendo": {
+      "raw_name": "plugin:product-management:pendo",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_similarweb": {
+      "raw_name": "plugin:product-management:similarweb",
+      "status": "needs_auth"
+    },
+    "plugin_product_management_slack": {
+      "raw_name": "plugin:product-management:slack",
+      "status": "needs_auth"
+    },
+    "plugin_productivity_gmail": {
+      "raw_name": "plugin:productivity:gmail",
+      "status": "failed"
+    },
+    "plugin_productivity_google_calendar": {
+      "raw_name": "plugin:productivity:google calendar",
+      "status": "failed"
+    },
+    "plugin_small_business_airwallex": {
+      "raw_name": "plugin:small-business:airwallex",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_apollo_io": {
+      "raw_name": "plugin:small-business:apollo-io",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_atlassian": {
+      "raw_name": "plugin:small-business:atlassian",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_canva": {
+      "raw_name": "plugin:small-business:canva",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_clay": {
+      "raw_name": "plugin:small-business:clay",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_docusign": {
+      "raw_name": "plugin:small-business:docusign",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_emergent": {
+      "raw_name": "plugin:small-business:emergent",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_expensify": {
+      "raw_name": "plugin:small-business:expensify",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_gmail": {
+      "raw_name": "plugin:small-business:gmail",
+      "status": "connected"
+    },
+    "plugin_small_business_google_calendar": {
+      "raw_name": "plugin:small-business:google-calendar",
+      "status": "connected"
+    },
+    "plugin_small_business_google_drive": {
+      "raw_name": "plugin:small-business:google-drive",
+      "status": "connected"
+    },
+    "plugin_small_business_gusto": {
+      "raw_name": "plugin:small-business:gusto",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_hubspot": {
+      "raw_name": "plugin:small-business:hubspot",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_intuit_mailchimp": {
+      "raw_name": "plugin:small-business:intuit-mailchimp",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_intuit_quickbooks": {
+      "raw_name": "plugin:small-business:intuit-quickbooks",
+      "status": "connected"
+    },
+    "plugin_small_business_myob": {
+      "raw_name": "plugin:small-business:myob",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_paypal": {
+      "raw_name": "plugin:small-business:paypal",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_ramp": {
+      "raw_name": "plugin:small-business:ramp",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_ringex_chat": {
+      "raw_name": "plugin:small-business:ringex-chat",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_shopify": {
+      "raw_name": "plugin:small-business:shopify",
+      "status": "connected"
+    },
+    "plugin_small_business_square": {
+      "raw_name": "plugin:small-business:square",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_stripe": {
+      "raw_name": "plugin:small-business:stripe",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_tiktok": {
+      "raw_name": "plugin:small-business:tiktok",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_trello": {
+      "raw_name": "plugin:small-business:trello",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_wix": {
+      "raw_name": "plugin:small-business:wix",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_xero": {
+      "raw_name": "plugin:small-business:xero",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_zapier": {
+      "raw_name": "plugin:small-business:zapier",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_zoho_books": {
+      "raw_name": "plugin:small-business:zoho-books",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_zoho_crm": {
+      "raw_name": "plugin:small-business:zoho-crm",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_zoho_desk": {
+      "raw_name": "plugin:small-business:zoho-desk",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_zoho_projects": {
+      "raw_name": "plugin:small-business:zoho-projects",
+      "status": "needs_auth"
+    },
+    "plugin_small_business_zoom": {
+      "raw_name": "plugin:small-business:zoom",
+      "status": "needs_auth"
+    },
+    "plugin_website_design_uxkin": {
+      "raw_name": "plugin:website-design:uxkin",
+      "status": "needs_auth"
+    }
+  },
+  "name": "cloud",
+  "platform": "linux",
+  "plugins": {
+    "agent-smith": {
+      "enabled": true,
+      "source": "synced",
+      "version": "2.5.1"
+    },
+    "claude-bridge": {
+      "enabled": true,
+      "source": "synced",
+      "version": "0.1.0"
+    },
+    "desktop-commander": {
+      "enabled": true,
+      "source": "synced",
+      "version": "0.2.0"
+    },
+    "frontend-design": {
+      "enabled": true,
+      "source": "synced",
+      "version": "1.1.1"
+    },
+    "github": {
+      "enabled": true,
+      "source": "synced",
+      "version": "unknown"
+    },
+    "github-portfolio-builder": {
+      "enabled": true,
+      "source": "synced",
+      "version": "1.1.0"
+    },
+    "modern-web-guidance": {
+      "enabled": true,
+      "source": "synced",
+      "version": "0.0.194"
+    },
+    "playwright": {
+      "enabled": true,
+      "source": "synced",
+      "version": "unknown"
+    },
+    "product-management": {
+      "enabled": true,
+      "source": "synced",
+      "version": "1.2.0"
+    },
+    "productivity": {
+      "enabled": true,
+      "source": "synced",
+      "version": "1.3.1"
+    },
+    "security-guidance": {
+      "enabled": true,
+      "source": "synced",
+      "version": "2.0.17"
+    },
+    "securitymaxxing": {
+      "enabled": true,
+      "source": "synced",
+      "version": "0.2.1"
+    },
+    "small-business": {
+      "enabled": true,
+      "source": "synced",
+      "version": "1.35.2"
+    },
+    "superpowers": {
+      "enabled": true,
+      "source": "synced",
+      "version": "7.0.2"
+    },
+    "website-design": {
+      "enabled": true,
+      "source": "synced",
+      "version": "1.0.0"
+    },
+    "website-quality-checker": {
+      "enabled": true,
+      "source": "synced",
+      "version": "1.0.0"
+    }
+  },
+  "skills": [
+    "agent-smith:analyze-agent",
+    "agent-smith:create-agent",
+    "built-in-browser",
+    "chrome-browser",
+    "claude-bridge:browser-bridge",
+    "computer-use",
+    "dbt-myplant-style",
+    "deep-research",
+    "desktop-commander:ai-tools-setup",
+    "desktop-commander:computer-health-check",
+    "desktop-commander:desktop-commander-overview",
+    "desktop-commander:knowledge-base",
+    "desktop-commander:obsidian-vault",
+    "desktop-commander:terminal",
+    "docs",
+    "docx",
+    "frontend-design:frontend-design",
+    "github-portfolio-builder:github-portfolio-builder",
+    "google-workspace",
+    "impeccable-design",
+    "import-memory",
+    "learn",
+    "model-router",
+    "modern-web-guidance:chrome-extensions",
+    "modern-web-guidance:modern-web-guidance",
+    "morning",
+    "pdf",
+    "pptx",
+    "product-management:brainstorm",
+    "product-management:competitive-brief",
+    "product-management:metrics-review",
+    "product-management:product-brainstorming",
+    "product-management:roadmap-update",
+    "product-management:sprint-planning",
+    "product-management:stakeholder-update",
+    "product-management:synthesize-research",
+    "product-management:write-spec",
+    "productivity:memory-management",
+    "productivity:start",
+    "productivity:task-management",
+    "productivity:update",
+    "securitymaxxing:api",
+    "securitymaxxing:audit",
+    "securitymaxxing:authn",
+    "securitymaxxing:authz",
+    "securitymaxxing:crypto",
+    "securitymaxxing:deps",
+    "securitymaxxing:diff",
+    "securitymaxxing:explain",
+    "securitymaxxing:fix",
+    "securitymaxxing:harden",
+    "securitymaxxing:injection",
+    "securitymaxxing:llm",
+    "securitymaxxing:llm-app-security",
+    "securitymaxxing:redteam",
+    "securitymaxxing:secrets",
+    "securitymaxxing:secure-coding",
+    "securitymaxxing:security-review-method",
+    "securitymaxxing:ship-check",
+    "securitymaxxing:threat-model",
+    "securitymaxxing:vibe-check",
+    "session-start-hook",
+    "site-preflight",
+    "skill-creator",
+    "small-business:ad-manager",
+    "small-business:ap-processor",
+    "small-business:brand-style",
+    "small-business:build-agent",
+    "small-business:build-connector",
+    "small-business:business-pulse",
+    "small-business:call-list",
+    "small-business:canva-creator",
+    "small-business:cash-flow-snapshot",
+    "small-business:close-month",
+    "small-business:content-strategy",
+    "small-business:contract-review",
+    "small-business:crm-autopilot",
+    "small-business:grant-rfp-writer",
+    "small-business:grow-pipeline",
+    "small-business:growth-pulse",
+    "small-business:hiring-screener",
+    "small-business:inbox-manager",
+    "small-business:inventory-planner",
+    "small-business:invoice-chase",
+    "small-business:job-post-builder",
+    "small-business:lead-finder",
+    "small-business:lead-triage",
+    "small-business:marketing-monday",
+    "small-business:monday-brief",
+    "small-business:month-end-prep",
+    "small-business:outreach-composer",
+    "small-business:pay-the-bills",
+    "small-business:payroll-prep",
+    "small-business:plan-payroll",
+    "small-business:proposal-builder",
+    "small-business:reactivate",
+    "small-business:report-builder",
+    "small-business:report-pack",
+    "small-business:restock",
+    "small-business:review-reputation",
+    "small-business:seo-ai-visibility",
+    "small-business:smb-onboard",
+    "small-business:smb-router",
+    "small-business:social-content-engine",
+    "small-business:speed-to-lead",
+    "small-business:tax-prep",
+    "small-business:tax-season-organizer",
+    "small-business:ticket-deflector",
+    "superpowers:brainstorming",
+    "superpowers:diagnosing-superpowers",
+    "superpowers:dispatching-parallel-agents",
+    "superpowers:executing-plans",
+    "superpowers:finishing-a-development-branch",
+    "superpowers:receiving-code-review",
+    "superpowers:requesting-code-review",
+    "superpowers:subagent-driven-development",
+    "superpowers:systematic-debugging",
+    "superpowers:test-driven-development",
+    "superpowers:using-git-worktrees",
+    "superpowers:using-superpowers",
+    "superpowers:verification-before-completion",
+    "superpowers:writing-plans",
+    "superpowers:writing-skills",
+    "website-design:design-system",
+    "website-design:landing-page",
+    "website-design:review-page",
+    "website-design:web-design-system",
+    "website-design:web-review",
+    "website-quality-checker:website-quality-checker",
+    "xlsx"
+  ],
+  "taken_at": "2026-11-17T00:40:01+00:00",
+  "tools": [
+    "Agent",
+    "Artifact",
+    "Bash",
+    "Edit",
+    "Glob",
+    "Grep",
+    "PushNotification",
+    "Read",
+    "Skill",
+    "ToolSearch",
+    "WebSearch",
+    "Write",
+    "mcp__claude_code_remote__get_session",
+    "mcp__claude_docs__batch",
+    "mcp__gmail__search_threads",
+    "mcp__google_drive__search_files",
+    "mcp__plugin_claude_bridge_chrome_devtools__navigate_page",
+    "mcp__plugin_playwright_playwright__browser_navigate",
+    "mcp__spotify__search",
+    "mcp__tldraw__exec"
+  ]
+}
