@@ -1,8 +1,8 @@
 # env parity report
 
-_generated 2026-12-10T12:28:53+00:00 from: `cloud` (2026-12-10T12:28:52+00:00, 2.1.341 (Claude Code)), `local-mac` (2026-12-10T12:26:28+00:00, 2.1.341 (Claude Code))_
+_generated 2026-12-10T21:14:30+00:00 from: `cloud` (2026-12-10T21:14:28+00:00, 2.1.341 (Claude Code)), `local-mac` (2026-12-10T12:26:28+00:00, 2.1.341 (Claude Code))_
 
-## ❌ 981 thing(s) missing somewhere
+## ❌ 972 thing(s) missing somewhere
 
 
 ### plugins
@@ -618,12 +618,6 @@ _generated 2026-12-10T12:28:53+00:00 from: `cloud` (2026-12-10T12:28:52+00:00, 2
 | `mcp__claude_docs__query` | cloud | **local-mac** |
 | `mcp__claude_docs__read` | cloud | **local-mac** |
 | `mcp__claude_docs__update` | cloud | **local-mac** |
-| `mcp__coursera__execute_analytics_query` | cloud | **local-mac** |
-| `mcp__coursera__get_course_material` | cloud | **local-mac** |
-| `mcp__coursera__list_enterprise_organizations` | cloud | **local-mac** |
-| `mcp__coursera__search_courses` | cloud | **local-mac** |
-| `mcp__coursera__search_hands_on_learning` | cloud | **local-mac** |
-| `mcp__coursera__search_videos` | cloud | **local-mac** |
 | `mcp__ed1d7247_8209_4a5f_84ce_5cda0c304072__compare_hotels` | local-mac | **cloud** |
 | `mcp__ed1d7247_8209_4a5f_84ce_5cda0c304072__hotel_details` | local-mac | **cloud** |
 | `mcp__ed1d7247_8209_4a5f_84ce_5cda0c304072__search_hotels` | local-mac | **cloud** |
@@ -991,9 +985,6 @@ _generated 2026-12-10T12:28:53+00:00 from: `cloud` (2026-12-10T12:28:52+00:00, 2
 | `mcp__tripadvisor__compare_hotels` | cloud | **local-mac** |
 | `mcp__tripadvisor__hotel_details` | cloud | **local-mac** |
 | `mcp__tripadvisor__search_hotels` | cloud | **local-mac** |
-| `mcp__uber__get_estimates_between_two_locations_claude` | cloud | **local-mac** |
-| `mcp__uber_eats__publish_analytics` | cloud | **local-mac** |
-| `mcp__uber_eats__search` | cloud | **local-mac** |
 | `mcp__visualize__read_me` | local-mac | **cloud** |
 | `mcp__visualize__show_widget` | local-mac | **cloud** |
 | `mcp__ziprecruiter__connect_account` | cloud | **local-mac** |
