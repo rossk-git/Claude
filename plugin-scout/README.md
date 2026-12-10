@@ -25,7 +25,7 @@ claude plugin marketplace add rossk-git/claude
 ```
 
 ```bash
-claude plugin install plugin-scout@rossk-tools
+claude plugin install plugin-scout@rossk-claude
 ```
 
 Or try it without installing:

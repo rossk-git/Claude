@@ -12,5 +12,5 @@ The website design skills, in one install.
 Site-Generator keeps its own skills in `.claude/skills/` (it has extra ones tied to its templates). When you improve impeccable or site-preflight there, copy the change here too.
 
 ```bash
-claude plugin install design-kit@rossk-tools
+claude plugin install design-kit@rossk-claude
 ```

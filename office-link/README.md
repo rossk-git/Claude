@@ -9,5 +9,5 @@ Hooks that tell [The Office](https://github.com/rossk-git/Projects/tree/main/the
 Used to live in `Cyber/.claude/settings.json`, which only covered the Cyber repo. As a plugin it works in every repo.
 
 ```bash
-claude plugin install office-link@rossk-tools
+claude plugin install office-link@rossk-claude
 ```

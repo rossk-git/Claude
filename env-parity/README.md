@@ -13,7 +13,7 @@ claude plugin marketplace add rossk-git/claude
 ```
 
 ```bash
-claude plugin install env-parity@rossk-tools
+claude plugin install env-parity@rossk-claude
 ```
 
 then in claude, on each local machine: `/env-parity:parity-schedule` (daily, 09:17).

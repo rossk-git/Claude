@@ -15,5 +15,5 @@ Plugin agents are namespaced, so inside a plugin install the workers are `omega:
 The canonical copy of these files is here. Cyber keeps a copy in `.claude/` so cloud sessions there work with no install.
 
 ```bash
-claude plugin install omega@rossk-tools
+claude plugin install omega@rossk-claude
 ```
