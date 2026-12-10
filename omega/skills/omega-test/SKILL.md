@@ -6,13 +6,10 @@ user-invocable: false
 # Test
 
 1. `cd` into the project from the brief. If `node_modules` is missing and there's a lockfile, run `npm ci` first.
-2. Run every check that applies (see `CLAUDE.md` for the full list):
-   - `questdrop/`: `npm run typecheck` and `npm run build`. Run `npm run test:db` only if the Supabase CLI is installed; otherwise mark it SKIPPED with the reason.
-   - `the-office/`: `npm test` and `npm run typecheck`.
-   - `chase-the-season/`: `npm test`.
-   - `site-generator/`: `node build.js`, then confirm the expected files show up in `dist/`.
-   - Static pages: load the page in headless Chromium (Playwright is pre-installed: `require('playwright')`) at 375px and 1280px wide. Fail on console errors or horizontal scroll.
-   - `tools/portscan/`: `python3 -m py_compile portscan.py` and `python3 portscan.py --help`. Scan only `127.0.0.1`.
+2. Run every check that applies. The repo's `CLAUDE.md` lists each folder's check commands; run those. Defaults when it lists none:
+   - Any folder with a `package.json` test script: `npm test` (plus `npm run typecheck` if it exists).
+   - Static pages: load the page in headless Chromium (Playwright: `require('playwright')`) at 375px and 1280px wide. Fail on console errors or horizontal scroll. Serve files from disk with `context.route(...)` and `route.fulfill` rather than starting a web server.
+   - Python scripts: `python3 -m py_compile <file>` and `--help`. Network tools scan only `127.0.0.1`.
 3. Then test the brief's specific **DONE WHEN** directly, whatever that takes.
 4. Never edit code or tests. Never skip, quarantine or weaken a test to get a pass.
 

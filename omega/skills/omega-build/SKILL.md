@@ -7,12 +7,10 @@ user-invocable: false
 
 1. Read the files in the brief before editing. Match the style around them: naming, formatting, how errors are handled, imports.
 2. Make the smallest change that meets **DONE WHEN**. No drive-by refactors, renames or new dependencies.
-3. Project conventions:
-   - `questdrop/`: Next.js app router and server actions in `app/actions.ts`. Supabase access goes through `lib/supabase/*`. RLS lives in migrations, so never bypass it with the service role in client code.
-   - `the-office/`: TypeScript, server in `server/`, UI in `web/`. Tests are in `test/*.test.ts` (node:test).
-   - Static sites (`sr-finance/`, `chase-the-season/`, `site-generator/`): plain HTML, CSS and JS. Use the CSS tokens and `DESIGN.md` where they exist. The UI must work at 375px wide.
-   - `tools/`: standard library only unless the brief says otherwise.
-   - Notes and writeups follow `notes/_TEMPLATE.md`.
+3. Project conventions: follow the repo's `CLAUDE.md` (its repo map lists each folder, its stack and its check commands) and any README or `DESIGN.md` in the folder you touch. Defaults when nothing says otherwise:
+   - Web UI: plain HTML, CSS and JS unless the folder says otherwise. Use the CSS tokens and `DESIGN.md` where they exist. The UI must work at 375px wide.
+   - Python tools: standard library only unless the brief says otherwise.
+   - Next.js + Supabase apps: never bypass RLS with the service role in client code.
 4. Self-check before reporting: run the project's quickest check from `CLAUDE.md` (typecheck or tests). If it fails, fix it, up to two tries.
 5. Never commit, push or change git config.
 
