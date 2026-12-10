@@ -1,0 +1,7 @@
+{
+  "name": "omega",
+  "description": "Omega loop: the main session plans, Haiku workers research, build, test and review in parallel until the done-when holds. Plus the changelog skill and /omega-reflect.",
+  "version": "0.1.0",
+  "keywords": ["agents", "orchestration", "haiku", "workflow"],
+  "license": "MIT"
+}

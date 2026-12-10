@@ -1,0 +1,7 @@
+{
+  "name": "env-parity",
+  "description": "Snapshots each environment's plugins, MCP servers, connectors, skills, agents, hooks and CLI tools, and reports what cloud sessions have that local ones don't (and vice versa).",
+  "version": "0.1.1",
+  "keywords": ["cloud", "parity", "drift", "plugins", "mcp"],
+  "license": "MIT"
+}

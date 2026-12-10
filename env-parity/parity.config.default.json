@@ -1,0 +1,19 @@
+{
+  "stale_after_days": 3,
+  "cli": ["git", "gh", "node", "npm", "npx", "python3", "uv", "jq", "rg", "docker", "bun"],
+  "ignore": {
+    "tools": [
+      "mcp__claude_code_remote__*",
+      "Artifact", "ArtifactComments", "ArtifactData", "ArtifactCheck",
+      "SendUserFile", "ReadNotifications", "ShowOnboardingRolePicker",
+      "SearchPlugins", "SuggestPluginInstall", "SuggestSkills", "SuggestConnectors",
+      "mcp__ide__*", "mcp__computer_use__*", "mcp__claude_in_chrome__*"
+    ],
+    "skills": ["session-start-hook"],
+    "mcp_servers": [],
+    "plugins": [],
+    "agents": [],
+    "hooks": [],
+    "cli": ["docker"]
+  }
+}

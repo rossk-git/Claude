@@ -1,0 +1,7 @@
+{
+  "name": "plugin-scout",
+  "description": "On every prompt, scans your installed plugins (skills, slash commands, agents, MCP servers) and tells Claude which ones look relevant or required for the request.",
+  "version": "0.1.0",
+  "keywords": ["hooks", "skills", "router", "discovery"],
+  "license": "MIT"
+}
