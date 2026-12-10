@@ -21,7 +21,7 @@ that are too short to say anything about.
 ## Install
 
 ```bash
-claude plugin marketplace add rossk-git/tools
+claude plugin marketplace add rossk-git/claude
 ```
 
 ```bash

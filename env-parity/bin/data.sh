@@ -5,7 +5,7 @@
 set -uo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 D="${PARITY_DATA_DIR:-$HOME/.env-parity}"
-URL="${PARITY_REPO_URL:-https://github.com/rossk-git/Tools.git}"
+URL="${PARITY_REPO_URL:-https://github.com/rossk-git/Claude.git}"
 BRANCH="${PARITY_BRANCH:-parity-data}"
 
 case "${1:-}" in
@@ -15,7 +15,7 @@ pull)
   else
     mkdir -p "$(dirname "$D")"
     git clone -q --branch "$BRANCH" --single-branch "$URL" "$D" 2>&1 | tail -3 \
-      || git clone -q --branch "$BRANCH" --single-branch "git@github.com:rossk-git/Tools.git" "$D" 2>&1 | tail -3
+      || git clone -q --branch "$BRANCH" --single-branch "git@github.com:rossk-git/Claude.git" "$D" 2>&1 | tail -3
   fi
   [ -e "$D/.git" ] || { echo "ERROR: couldn't clone $URL ($BRANCH) into $D"; exit 1; }
   echo "DATA_DIR=$D"

@@ -9,7 +9,7 @@ of this repo. `REPORT.md` on that branch says what one env has that another does
 ## install
 
 ```bash
-claude plugin marketplace add rossk-git/tools
+claude plugin marketplace add rossk-git/claude
 ```
 
 ```bash
@@ -18,7 +18,7 @@ claude plugin install env-parity@rossk-tools
 
 then in claude, on each local machine: `/env-parity:parity-schedule` (daily, 09:17).
 
-**cloud:** a claude.ai scheduled task (fresh session each run, `rossk-git/tools`
+**cloud:** a claude.ai scheduled task (fresh session each run, `rossk-git/claude`
 attached) runs the same check. its prompt just points at
 `env-parity/commands/parity-check.md`, so it works even if the plugin isn't
 installed in cloud yet.
