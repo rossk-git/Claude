@@ -2,7 +2,7 @@
   "agents": [
     "claude-bridge:browser-runner"
   ],
-  "claude_version": "2.1.341 (Claude Code)",
+  "claude_version": "2.1.346 (Claude Code)",
   "cli": {
     "bun": "1.4.4",
     "docker": "Docker version 29.9.3, build 5457199",
@@ -94,6 +94,14 @@
     },
     "plugin_productivity_linear": {
       "raw_name": "plugin:productivity:linear",
+      "status": "failed"
+    },
+    "plugin_resumenext_resume_examples_resumenext_resume_examples": {
+      "raw_name": "plugin:resumenext-resume-examples:resumenext-resume-examples",
+      "status": "failed"
+    },
+    "plugin_resumenext_resume_skills_resumenext_resume_skills": {
+      "raw_name": "plugin:resumenext-resume-skills:resumenext-resume-skills",
       "status": "failed"
     },
     "plugin_small_business_airwallex": {
@@ -299,10 +307,20 @@
       "source": "synced",
       "version": "4.0.528"
     },
+    "resumenext-resume-examples": {
+      "enabled": true,
+      "source": "synced",
+      "version": "1.0.0"
+    },
+    "resumenext-resume-skills": {
+      "enabled": true,
+      "source": "synced",
+      "version": "1.0.0"
+    },
     "security-guidance": {
       "enabled": true,
       "source": "synced",
-      "version": "2.0.23"
+      "version": "2.0.25"
     },
     "securitymaxxing": {
       "enabled": true,
@@ -456,7 +474,7 @@
     "website-design:web-review",
     "website-quality-checker:website-quality-checker"
   ],
-  "taken_at": "2026-12-10T21:14:28+00:00",
+  "taken_at": "2026-12-11T21:14:40+00:00",
   "tools": [
     "Agent",
     "Bash",
@@ -596,6 +614,12 @@
     "mcp__claude_in_chrome__tabs_context_mcp",
     "mcp__claude_in_chrome__tabs_create_mcp",
     "mcp__claude_in_chrome__upload_image",
+    "mcp__coursera__execute_analytics_query",
+    "mcp__coursera__get_course_material",
+    "mcp__coursera__list_enterprise_organizations",
+    "mcp__coursera__search_courses",
+    "mcp__coursera__search_hands_on_learning",
+    "mcp__coursera__search_videos",
     "mcp__freehire_account__add_cv",
     "mcp__freehire_account__apply_job",
     "mcp__freehire_account__auto_apply_get",
@@ -722,6 +746,24 @@
     "mcp__memory__memory_read",
     "mcp__memory__memory_str_replace",
     "mcp__memory__memory_write",
+    "mcp__resumemaster__generate_cover_letter",
+    "mcp__resumemaster__get_job",
+    "mcp__resumemaster__get_profile",
+    "mcp__resumemaster__get_resume",
+    "mcp__resumemaster__import_job",
+    "mcp__resumemaster__import_resume",
+    "mcp__resumemaster__list_applications",
+    "mcp__resumemaster__list_resumes",
+    "mcp__resumemaster__match_job",
+    "mcp__resumemaster__prepare_application",
+    "mcp__resumemaster__search_jobs",
+    "mcp__resumemaster__tailor_resume",
+    "mcp__resumemaster__update_application_status",
+    "mcp__resumemaster__update_profile",
+    "mcp__resumenext_resume_examples__find_resume_examples",
+    "mcp__resumenext_resume_examples__list_resume_templates",
+    "mcp__resumenext_resume_skills__check_resume_skills",
+    "mcp__resumenext_resume_skills__find_resume_skills",
     "mcp__slicktrip__add_flight_bucket_list",
     "mcp__slicktrip__add_hotel_bucket_list",
     "mcp__slicktrip__booking_options",
@@ -787,6 +829,9 @@
     "mcp__tripadvisor__compare_hotels",
     "mcp__tripadvisor__hotel_details",
     "mcp__tripadvisor__search_hotels",
+    "mcp__uber__get_estimates_between_two_locations_claude",
+    "mcp__uber_eats__publish_analytics",
+    "mcp__uber_eats__search",
     "mcp__ziprecruiter__connect_account",
     "mcp__ziprecruiter__connection_status",
     "mcp__ziprecruiter__create_application",

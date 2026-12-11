@@ -1,8 +1,8 @@
 # env parity report
 
-_generated 2026-12-10T22:48:48+00:00 from: `cloud` (2026-12-10T21:14:28+00:00, 2.1.341 (Claude Code)), `local-mac` (2026-12-10T22:48:47+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-11T21:14:42+00:00 from: `cloud` (2026-12-11T21:14:40+00:00, 2.1.346 (Claude Code)), `local-mac` (2026-12-10T22:48:47+00:00, 2.1.345 (Claude Code))_
 
-## ❌ 223 thing(s) missing somewhere
+## ❌ 248 thing(s) missing somewhere
 
 
 ### plugins
@@ -25,6 +25,8 @@ _generated 2026-12-10T22:48:48+00:00 from: `cloud` (2026-12-10T21:14:28+00:00, 2
 | `omega` | local-mac | **cloud** |
 | `palette-and-layout-references` | local-mac | **cloud** |
 | `plugin-scout` | local-mac | **cloud** |
+| `resumenext-resume-examples` | cloud | **local-mac** |
+| `resumenext-resume-skills` | cloud | **local-mac** |
 | `rp-character-voice` | local-mac | **cloud** |
 | `site-preflight` | local-mac | **cloud** |
 | `site-texture` | local-mac | **cloud** |
@@ -50,6 +52,8 @@ _generated 2026-12-10T22:48:48+00:00 from: `cloud` (2026-12-10T21:14:28+00:00, 2
 | `microsoft_365` | local-mac | **cloud** |
 | `pintrest` | local-mac | **cloud** |
 | `plugin_productivity_asana` | cloud | **local-mac** |
+| `plugin_resumenext_resume_examples_resumenext_resume_examples` | cloud | **local-mac** |
+| `plugin_resumenext_resume_skills_resumenext_resume_skills` | cloud | **local-mac** |
 | `plugin_small_business_docusign` | cloud | **local-mac** |
 | `plugin_small_business_hubspot` | cloud | **local-mac** |
 | `plugin_small_business_zoom` | cloud | **local-mac** |
@@ -206,6 +210,12 @@ _generated 2026-12-10T22:48:48+00:00 from: `cloud` (2026-12-10T21:14:28+00:00, 2
 | `mcp__claude_artifacts__unwatch` | cloud | **local-mac** |
 | `mcp__claude_artifacts__upload_asset` | cloud | **local-mac** |
 | `mcp__claude_artifacts__watch` | cloud | **local-mac** |
+| `mcp__coursera__execute_analytics_query` | cloud | **local-mac** |
+| `mcp__coursera__get_course_material` | cloud | **local-mac** |
+| `mcp__coursera__list_enterprise_organizations` | cloud | **local-mac** |
+| `mcp__coursera__search_courses` | cloud | **local-mac** |
+| `mcp__coursera__search_hands_on_learning` | cloud | **local-mac** |
+| `mcp__coursera__search_videos` | cloud | **local-mac** |
 | `mcp__hearthbot__close_decision` | cloud | **local-mac** |
 | `mcp__hearthbot__connect_device` | cloud | **local-mac** |
 | `mcp__hearthbot__edit_message` | cloud | **local-mac** |
@@ -244,9 +254,24 @@ _generated 2026-12-10T22:48:48+00:00 from: `cloud` (2026-12-10T21:14:28+00:00, 2
 | `mcp__memory__memory_read` | cloud | **local-mac** |
 | `mcp__memory__memory_str_replace` | cloud | **local-mac** |
 | `mcp__memory__memory_write` | cloud | **local-mac** |
-| `mcp__uber__get_estimates_between_two_locations_claude` | local-mac | **cloud** |
-| `mcp__uber_eats__publish_analytics` | local-mac | **cloud** |
-| `mcp__uber_eats__search` | local-mac | **cloud** |
+| `mcp__resumemaster__generate_cover_letter` | cloud | **local-mac** |
+| `mcp__resumemaster__get_job` | cloud | **local-mac** |
+| `mcp__resumemaster__get_profile` | cloud | **local-mac** |
+| `mcp__resumemaster__get_resume` | cloud | **local-mac** |
+| `mcp__resumemaster__import_job` | cloud | **local-mac** |
+| `mcp__resumemaster__import_resume` | cloud | **local-mac** |
+| `mcp__resumemaster__list_applications` | cloud | **local-mac** |
+| `mcp__resumemaster__list_resumes` | cloud | **local-mac** |
+| `mcp__resumemaster__match_job` | cloud | **local-mac** |
+| `mcp__resumemaster__prepare_application` | cloud | **local-mac** |
+| `mcp__resumemaster__search_jobs` | cloud | **local-mac** |
+| `mcp__resumemaster__tailor_resume` | cloud | **local-mac** |
+| `mcp__resumemaster__update_application_status` | cloud | **local-mac** |
+| `mcp__resumemaster__update_profile` | cloud | **local-mac** |
+| `mcp__resumenext_resume_examples__find_resume_examples` | cloud | **local-mac** |
+| `mcp__resumenext_resume_examples__list_resume_templates` | cloud | **local-mac** |
+| `mcp__resumenext_resume_skills__check_resume_skills` | cloud | **local-mac** |
+| `mcp__resumenext_resume_skills__find_resume_skills` | cloud | **local-mac** |
 | `propose_skills` | cloud | **local-mac** |
 
 ### cli
@@ -260,6 +285,7 @@ _generated 2026-12-10T22:48:48+00:00 from: `cloud` (2026-12-10T21:14:28+00:00, 2
 
 ## ⚠️ heads up
 
+- plugin `security-guidance` versions differ: cloud=2.0.25, local-mac=2.0.23
 - mcp `plugin_github_github` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude_eu` status differs: cloud=failed, local-mac=needs_auth
