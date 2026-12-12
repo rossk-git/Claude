@@ -1,8 +1,8 @@
 # env parity report
 
-_generated 2026-12-11T21:14:42+00:00 from: `cloud` (2026-12-11T21:14:40+00:00, 2.1.346 (Claude Code)), `local-mac` (2026-12-10T22:48:47+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2.1.346 (Claude Code)), `local-mac` (2026-12-10T22:48:47+00:00, 2.1.345 (Claude Code))_
 
-## ❌ 248 thing(s) missing somewhere
+## ❌ 266 thing(s) missing somewhere
 
 
 ### plugins
@@ -272,6 +272,24 @@ _generated 2026-12-11T21:14:42+00:00 from: `cloud` (2026-12-11T21:14:40+00:00, 2
 | `mcp__resumenext_resume_examples__list_resume_templates` | cloud | **local-mac** |
 | `mcp__resumenext_resume_skills__check_resume_skills` | cloud | **local-mac** |
 | `mcp__resumenext_resume_skills__find_resume_skills` | cloud | **local-mac** |
+| `mcp__taste_engine__get_brand_adherence_result` | local-mac | **cloud** |
+| `mcp__taste_engine__get_brand_asset_result` | local-mac | **cloud** |
+| `mcp__taste_engine__get_brand_kit_result` | local-mac | **cloud** |
+| `mcp__taste_engine__get_deck_slides` | cloud | **local-mac** |
+| `mcp__taste_engine__get_extraction` | cloud | **local-mac** |
+| `mcp__taste_engine__get_photography_result` | local-mac | **cloud** |
+| `mcp__taste_engine__get_verification` | cloud | **local-mac** |
+| `mcp__taste_engine__get_website_result` | local-mac | **cloud** |
+| `mcp__taste_engine__list_brand_adherence_jobs` | local-mac | **cloud** |
+| `mcp__taste_engine__list_brand_extractions` | local-mac | **cloud** |
+| `mcp__taste_engine__list_extractions` | cloud | **local-mac** |
+| `mcp__taste_engine__list_verifications` | cloud | **local-mac** |
+| `mcp__taste_engine__lookup_slop` | local-mac | **cloud** |
+| `mcp__taste_engine__poll_brand_adherence` | local-mac | **cloud** |
+| `mcp__taste_engine__poll_brand_extraction` | local-mac | **cloud** |
+| `mcp__taste_engine__search` | cloud | **local-mac** |
+| `mcp__taste_engine__search_brands` | local-mac | **cloud** |
+| `mcp__taste_engine__search_similar_brands` | local-mac | **cloud** |
 | `propose_skills` | cloud | **local-mac** |
 
 ### cli
@@ -286,6 +304,7 @@ _generated 2026-12-11T21:14:42+00:00 from: `cloud` (2026-12-11T21:14:40+00:00, 2
 ## ⚠️ heads up
 
 - plugin `security-guidance` versions differ: cloud=2.0.25, local-mac=2.0.23
+- plugin `superpowers` versions differ: cloud=7.1.0, local-mac=7.0.2
 - mcp `plugin_github_github` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude_eu` status differs: cloud=failed, local-mac=needs_auth
