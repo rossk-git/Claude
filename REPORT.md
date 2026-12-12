@@ -1,8 +1,8 @@
 # env parity report
 
-_generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2.1.346 (Claude Code)), `local-mac` (2026-12-10T22:48:47+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-12T23:27:19+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2.1.346 (Claude Code)), `local-mac` (2026-12-12T23:27:18+00:00, 2.1.345 (Claude Code))_
 
-## ❌ 266 thing(s) missing somewhere
+## ❌ 320 thing(s) missing somewhere
 
 
 ### plugins
@@ -10,6 +10,7 @@ _generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2
 | item | has it | missing in |
 |---|---|---|
 | `cc-plugin-agents-md` | local-mac | **cloud** |
+| `cc-plugin-easel` | local-mac | **cloud** |
 | `cc-plugin-plugin-authoring` | local-mac | **cloud** |
 | `cc-plugin-privacy` | local-mac | **cloud** |
 | `cc-plugin-telemetry` | local-mac | **cloud** |
@@ -25,8 +26,6 @@ _generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2
 | `omega` | local-mac | **cloud** |
 | `palette-and-layout-references` | local-mac | **cloud** |
 | `plugin-scout` | local-mac | **cloud** |
-| `resumenext-resume-examples` | cloud | **local-mac** |
-| `resumenext-resume-skills` | cloud | **local-mac** |
 | `rp-character-voice` | local-mac | **cloud** |
 | `site-preflight` | local-mac | **cloud** |
 | `site-texture` | local-mac | **cloud** |
@@ -52,11 +51,10 @@ _generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2
 | `microsoft_365` | local-mac | **cloud** |
 | `pintrest` | local-mac | **cloud** |
 | `plugin_productivity_asana` | cloud | **local-mac** |
-| `plugin_resumenext_resume_examples_resumenext_resume_examples` | cloud | **local-mac** |
-| `plugin_resumenext_resume_skills_resumenext_resume_skills` | cloud | **local-mac** |
 | `plugin_small_business_docusign` | cloud | **local-mac** |
 | `plugin_small_business_hubspot` | cloud | **local-mac** |
 | `plugin_small_business_zoom` | cloud | **local-mac** |
+| `resumemaster` | local-mac | **cloud** |
 | `sentry` | local-mac | **cloud** |
 | `slicktrip` | local-mac | **cloud** |
 | `spotify` | local-mac | **cloud** |
@@ -74,10 +72,8 @@ _generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2
 |---|---|---|
 | `built-in-browser` | local-mac | **cloud** |
 | `chrome-browser` | local-mac | **cloud** |
-| `client-site-builder` | local-mac | **cloud** |
 | `client-site-builder:client-site-builder` | local-mac | **cloud** |
 | `computer-use` | local-mac | **cloud** |
-| `dbt-myplant-style` | local-mac | **cloud** |
 | `dbt-myplant-style:dbt-myplant-style` | local-mac | **cloud** |
 | `deep-research` | local-mac | **cloud** |
 | `design-kit:impeccable` | local-mac | **cloud** |
@@ -88,11 +84,9 @@ _generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2
 | `env-parity:parity-check` | local-mac | **cloud** |
 | `env-parity:parity-schedule` | local-mac | **cloud** |
 | `google-workspace` | local-mac | **cloud** |
-| `impeccable-design` | local-mac | **cloud** |
 | `impeccable-design:impeccable-design` | local-mac | **cloud** |
 | `import-memory` | local-mac | **cloud** |
 | `learn` | local-mac | **cloud** |
-| `model-router` | local-mac | **cloud** |
 | `model-router:model-router` | local-mac | **cloud** |
 | `morning` | local-mac | **cloud** |
 | `omega:changelog` | local-mac | **cloud** |
@@ -102,21 +96,15 @@ _generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2
 | `omega:omega-reflect` | local-mac | **cloud** |
 | `omega:omega-review` | local-mac | **cloud** |
 | `omega:omega-test` | local-mac | **cloud** |
-| `palette-and-layout-references` | local-mac | **cloud** |
 | `palette-and-layout-references:palette-and-layout-references` | local-mac | **cloud** |
 | `pdf` | local-mac | **cloud** |
 | `plugin-scout:scout` | local-mac | **cloud** |
 | `pptx` | local-mac | **cloud** |
-| `rp-character-voice` | local-mac | **cloud** |
 | `rp-character-voice:rp-character-voice` | local-mac | **cloud** |
-| `site-preflight` | local-mac | **cloud** |
 | `site-preflight:site-preflight` | local-mac | **cloud** |
-| `site-texture` | local-mac | **cloud** |
 | `site-texture:site-texture` | local-mac | **cloud** |
 | `skill-creator` | local-mac | **cloud** |
-| `world-builder` | local-mac | **cloud** |
 | `world-builder:world-builder` | local-mac | **cloud** |
-| `world-roleplay` | local-mac | **cloud** |
 | `world-roleplay:world-roleplay` | local-mac | **cloud** |
 | `xlsx` | local-mac | **cloud** |
 
@@ -254,42 +242,108 @@ _generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2
 | `mcp__memory__memory_read` | cloud | **local-mac** |
 | `mcp__memory__memory_str_replace` | cloud | **local-mac** |
 | `mcp__memory__memory_write` | cloud | **local-mac** |
-| `mcp__resumemaster__generate_cover_letter` | cloud | **local-mac** |
-| `mcp__resumemaster__get_job` | cloud | **local-mac** |
-| `mcp__resumemaster__get_profile` | cloud | **local-mac** |
-| `mcp__resumemaster__get_resume` | cloud | **local-mac** |
-| `mcp__resumemaster__import_job` | cloud | **local-mac** |
-| `mcp__resumemaster__import_resume` | cloud | **local-mac** |
-| `mcp__resumemaster__list_applications` | cloud | **local-mac** |
-| `mcp__resumemaster__list_resumes` | cloud | **local-mac** |
-| `mcp__resumemaster__match_job` | cloud | **local-mac** |
-| `mcp__resumemaster__prepare_application` | cloud | **local-mac** |
-| `mcp__resumemaster__search_jobs` | cloud | **local-mac** |
-| `mcp__resumemaster__tailor_resume` | cloud | **local-mac** |
-| `mcp__resumemaster__update_application_status` | cloud | **local-mac** |
-| `mcp__resumemaster__update_profile` | cloud | **local-mac** |
-| `mcp__resumenext_resume_examples__find_resume_examples` | cloud | **local-mac** |
-| `mcp__resumenext_resume_examples__list_resume_templates` | cloud | **local-mac** |
-| `mcp__resumenext_resume_skills__check_resume_skills` | cloud | **local-mac** |
-| `mcp__resumenext_resume_skills__find_resume_skills` | cloud | **local-mac** |
-| `mcp__taste_engine__get_brand_adherence_result` | local-mac | **cloud** |
-| `mcp__taste_engine__get_brand_asset_result` | local-mac | **cloud** |
-| `mcp__taste_engine__get_brand_kit_result` | local-mac | **cloud** |
-| `mcp__taste_engine__get_deck_slides` | cloud | **local-mac** |
-| `mcp__taste_engine__get_extraction` | cloud | **local-mac** |
-| `mcp__taste_engine__get_photography_result` | local-mac | **cloud** |
-| `mcp__taste_engine__get_verification` | cloud | **local-mac** |
-| `mcp__taste_engine__get_website_result` | local-mac | **cloud** |
-| `mcp__taste_engine__list_brand_adherence_jobs` | local-mac | **cloud** |
-| `mcp__taste_engine__list_brand_extractions` | local-mac | **cloud** |
-| `mcp__taste_engine__list_extractions` | cloud | **local-mac** |
-| `mcp__taste_engine__list_verifications` | cloud | **local-mac** |
-| `mcp__taste_engine__lookup_slop` | local-mac | **cloud** |
-| `mcp__taste_engine__poll_brand_adherence` | local-mac | **cloud** |
-| `mcp__taste_engine__poll_brand_extraction` | local-mac | **cloud** |
-| `mcp__taste_engine__search` | cloud | **local-mac** |
-| `mcp__taste_engine__search_brands` | local-mac | **cloud** |
-| `mcp__taste_engine__search_similar_brands` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__click` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__close_page` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__drag` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__emulate` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__evaluate_script` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__fill` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__fill_form` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__get_console_message` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__get_network_request` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__handle_dialog` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__hover` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__lighthouse_audit` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__list_console_messages` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__list_network_requests` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__list_pages` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__navigate_page` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__new_page` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__performance_analyze_insight` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__performance_start_trace` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__performance_stop_trace` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__press_key` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__resize_page` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__select_page` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__take_heapsnapshot` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__take_screenshot` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__take_snapshot` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__type_text` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__upload_file` | local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__wait_for` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__create_directory` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__edit_block` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__force_terminate` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__get_config` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__get_file_info` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__get_more_search_results` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__get_recent_tool_calls` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__get_usage_stats` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__give_feedback_to_desktop_commander` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__interact_with_process` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__kill_process` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__list_directory` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__list_processes` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__list_searches` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__list_sessions` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__move_file` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__read_file` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__read_multiple_files` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__read_process_output` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__set_config_value` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__start_process` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__start_search` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__stop_search` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__write_file` | local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__write_pdf` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_click` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_close` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_console_messages` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_drag` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_drop` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_emulate_media` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_evaluate` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_file_upload` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_fill_form` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_find` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_handle_dialog` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_hover` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_navigate` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_navigate_back` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_network_request` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_network_requests` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_press_key` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_resize` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_run_code_unsafe` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_select_option` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_snapshot` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_tabs` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_take_screenshot` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_type` | local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_wait_for` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__create-digital-product` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__create_store` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__find-mock-shop-catalogs` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__find-sample-product` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__get-digital-product` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__graphql_mutation` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__graphql_query` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__graphql_schema` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__import-mock-shop-catalog` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__open-digital-products-install` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__publish-digital-product` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__search-collective-product-candidates` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__search_docs_chunks` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__show-collective-products` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__store_info` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__switch-shop` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__theme_bash` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__theme_commit` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__theme_publish` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__theme_screenshot` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__upload-digital-product-file` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__upload_file` | local-mac | **cloud** |
+| `mcp__plugin_small_business_shopify__use_skill` | local-mac | **cloud** |
 | `propose_skills` | cloud | **local-mac** |
 
 ### cli
@@ -303,8 +357,6 @@ _generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2
 
 ## ⚠️ heads up
 
-- plugin `security-guidance` versions differ: cloud=2.0.25, local-mac=2.0.23
-- plugin `superpowers` versions differ: cloud=7.1.0, local-mac=7.0.2
 - mcp `plugin_github_github` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude_eu` status differs: cloud=failed, local-mac=needs_auth
@@ -316,6 +368,8 @@ _generated 2026-12-12T21:14:51+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2
 - mcp `plugin_productivity_atlassian` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_productivity_clickup` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_productivity_linear` status differs: cloud=failed, local-mac=needs_auth
+- mcp `plugin_resumenext_resume_examples_resumenext_resume_examples` status differs: cloud=failed, local-mac=connected
+- mcp `plugin_resumenext_resume_skills_resumenext_resume_skills` status differs: cloud=failed, local-mac=connected
 - mcp `plugin_small_business_airwallex` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_small_business_apollo_io` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_small_business_atlassian` status differs: cloud=failed, local-mac=needs_auth
