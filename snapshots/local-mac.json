@@ -62,7 +62,7 @@
     },
     "indeed": {
       "raw_name": "claude.ai Indeed",
-      "status": "failed"
+      "status": "connected"
     },
     "is_it_legit_by_m8ven": {
       "raw_name": "claude.ai Is It Legit by M8ven",
@@ -350,11 +350,6 @@
       "version": "2.5.1"
     },
     "cc-plugin-agents-md": {
-      "enabled": true,
-      "source": "builtin",
-      "version": "unknown"
-    },
-    "cc-plugin-easel": {
       "enabled": true,
       "source": "builtin",
       "version": "unknown"
@@ -712,7 +707,7 @@
     "world-roleplay:world-roleplay",
     "xlsx"
   ],
-  "taken_at": "2026-12-12T23:27:18+00:00",
+  "taken_at": "2026-12-13T23:33:07+00:00",
   "tools": [
     "Agent",
     "Bash",
@@ -946,20 +941,6 @@
     "mcp__plugin_small_business_shopify__upload-digital-product-file",
     "mcp__plugin_small_business_shopify__upload_file",
     "mcp__plugin_small_business_shopify__use_skill",
-    "mcp__resumemaster__generate_cover_letter",
-    "mcp__resumemaster__get_job",
-    "mcp__resumemaster__get_profile",
-    "mcp__resumemaster__get_resume",
-    "mcp__resumemaster__import_job",
-    "mcp__resumemaster__import_resume",
-    "mcp__resumemaster__list_applications",
-    "mcp__resumemaster__list_resumes",
-    "mcp__resumemaster__match_job",
-    "mcp__resumemaster__prepare_application",
-    "mcp__resumemaster__search_jobs",
-    "mcp__resumemaster__tailor_resume",
-    "mcp__resumemaster__update_application_status",
-    "mcp__resumemaster__update_profile",
     "mcp__resumenext_resume_examples__find_resume_examples",
     "mcp__resumenext_resume_examples__list_resume_templates",
     "mcp__resumenext_resume_skills__check_resume_skills",

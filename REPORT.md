@@ -1,8 +1,8 @@
 # env parity report
 
-_generated 2026-12-13T21:14:43+00:00 from: `cloud` (2026-12-13T21:14:42+00:00, 2.1.346 (Claude Code)), `local-mac` (2026-12-12T23:27:18+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-13T23:33:08+00:00 from: `cloud` (2026-12-13T21:14:42+00:00, 2.1.346 (Claude Code)), `local-mac` (2026-12-13T23:33:07+00:00, 2.1.345 (Claude Code))_
 
-## ❌ 324 thing(s) missing somewhere
+## ❌ 337 thing(s) missing somewhere
 
 
 ### plugins
@@ -10,7 +10,6 @@ _generated 2026-12-13T21:14:43+00:00 from: `cloud` (2026-12-13T21:14:42+00:00, 2
 | item | has it | missing in |
 |---|---|---|
 | `cc-plugin-agents-md` | local-mac | **cloud** |
-| `cc-plugin-easel` | local-mac | **cloud** |
 | `cc-plugin-plugin-authoring` | local-mac | **cloud** |
 | `cc-plugin-privacy` | local-mac | **cloud** |
 | `cc-plugin-telemetry` | local-mac | **cloud** |
@@ -344,6 +343,20 @@ _generated 2026-12-13T21:14:43+00:00 from: `cloud` (2026-12-13T21:14:42+00:00, 2
 | `mcp__plugin_small_business_shopify__upload-digital-product-file` | local-mac | **cloud** |
 | `mcp__plugin_small_business_shopify__upload_file` | local-mac | **cloud** |
 | `mcp__plugin_small_business_shopify__use_skill` | local-mac | **cloud** |
+| `mcp__resumemaster__generate_cover_letter` | cloud | **local-mac** |
+| `mcp__resumemaster__get_job` | cloud | **local-mac** |
+| `mcp__resumemaster__get_profile` | cloud | **local-mac** |
+| `mcp__resumemaster__get_resume` | cloud | **local-mac** |
+| `mcp__resumemaster__import_job` | cloud | **local-mac** |
+| `mcp__resumemaster__import_resume` | cloud | **local-mac** |
+| `mcp__resumemaster__list_applications` | cloud | **local-mac** |
+| `mcp__resumemaster__list_resumes` | cloud | **local-mac** |
+| `mcp__resumemaster__match_job` | cloud | **local-mac** |
+| `mcp__resumemaster__prepare_application` | cloud | **local-mac** |
+| `mcp__resumemaster__search_jobs` | cloud | **local-mac** |
+| `mcp__resumemaster__tailor_resume` | cloud | **local-mac** |
+| `mcp__resumemaster__update_application_status` | cloud | **local-mac** |
+| `mcp__resumemaster__update_profile` | cloud | **local-mac** |
 | `mcp__resumenext_resume_examples__find_resume_examples` | local-mac | **cloud** |
 | `mcp__resumenext_resume_examples__list_resume_templates` | local-mac | **cloud** |
 | `mcp__resumenext_resume_skills__check_resume_skills` | local-mac | **cloud** |
