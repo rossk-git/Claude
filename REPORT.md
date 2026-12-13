@@ -1,8 +1,8 @@
 # env parity report
 
-_generated 2026-12-12T23:27:19+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2.1.346 (Claude Code)), `local-mac` (2026-12-12T23:27:18+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-13T21:14:43+00:00 from: `cloud` (2026-12-13T21:14:42+00:00, 2.1.346 (Claude Code)), `local-mac` (2026-12-12T23:27:18+00:00, 2.1.345 (Claude Code))_
 
-## ❌ 320 thing(s) missing somewhere
+## ❌ 324 thing(s) missing somewhere
 
 
 ### plugins
@@ -344,6 +344,10 @@ _generated 2026-12-12T23:27:19+00:00 from: `cloud` (2026-12-12T21:14:50+00:00, 2
 | `mcp__plugin_small_business_shopify__upload-digital-product-file` | local-mac | **cloud** |
 | `mcp__plugin_small_business_shopify__upload_file` | local-mac | **cloud** |
 | `mcp__plugin_small_business_shopify__use_skill` | local-mac | **cloud** |
+| `mcp__resumenext_resume_examples__find_resume_examples` | local-mac | **cloud** |
+| `mcp__resumenext_resume_examples__list_resume_templates` | local-mac | **cloud** |
+| `mcp__resumenext_resume_skills__check_resume_skills` | local-mac | **cloud** |
+| `mcp__resumenext_resume_skills__find_resume_skills` | local-mac | **cloud** |
 | `propose_skills` | cloud | **local-mac** |
 
 ### cli
