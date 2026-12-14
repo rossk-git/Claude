@@ -1,8 +1,8 @@
 # env parity report
 
-_generated 2026-12-13T23:33:08+00:00 from: `cloud` (2026-12-13T21:14:42+00:00, 2.1.346 (Claude Code)), `local-mac` (2026-12-13T23:33:07+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-14T21:14:39+00:00 from: `cloud` (2026-12-14T21:14:38+00:00, 2.1.347 (Claude Code)), `local-mac` (2026-12-13T23:33:07+00:00, 2.1.345 (Claude Code))_
 
-## ❌ 337 thing(s) missing somewhere
+## ❌ 334 thing(s) missing somewhere
 
 
 ### plugins
@@ -163,6 +163,7 @@ _generated 2026-12-13T23:33:08+00:00 from: `cloud` (2026-12-13T21:14:42+00:00, 2
 | `mcp__claude_artifacts__db_usage` | cloud | **local-mac** |
 | `mcp__claude_artifacts__db_whoami` | cloud | **local-mac** |
 | `mcp__claude_artifacts__db_write` | cloud | **local-mac** |
+| `mcp__claude_artifacts__db_write_files` | cloud | **local-mac** |
 | `mcp__claude_artifacts__declare_capabilities` | cloud | **local-mac** |
 | `mcp__claude_artifacts__delete_artifact` | cloud | **local-mac** |
 | `mcp__claude_artifacts__delete_asset` | cloud | **local-mac** |
@@ -357,10 +358,6 @@ _generated 2026-12-13T23:33:08+00:00 from: `cloud` (2026-12-13T21:14:42+00:00, 2
 | `mcp__resumemaster__tailor_resume` | cloud | **local-mac** |
 | `mcp__resumemaster__update_application_status` | cloud | **local-mac** |
 | `mcp__resumemaster__update_profile` | cloud | **local-mac** |
-| `mcp__resumenext_resume_examples__find_resume_examples` | local-mac | **cloud** |
-| `mcp__resumenext_resume_examples__list_resume_templates` | local-mac | **cloud** |
-| `mcp__resumenext_resume_skills__check_resume_skills` | local-mac | **cloud** |
-| `mcp__resumenext_resume_skills__find_resume_skills` | local-mac | **cloud** |
 | `propose_skills` | cloud | **local-mac** |
 
 ### cli
