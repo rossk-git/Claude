@@ -2,7 +2,7 @@
   "agents": [
     "claude-bridge:browser-runner"
   ],
-  "claude_version": "2.1.347 (Claude Code)",
+  "claude_version": "2.1.348 (Claude Code)",
   "cli": {
     "bun": "1.4.4",
     "docker": "Docker version 29.9.3, build 5457199",
@@ -320,7 +320,7 @@
     "security-guidance": {
       "enabled": true,
       "source": "synced",
-      "version": "2.0.25"
+      "version": "2.0.26"
     },
     "securitymaxxing": {
       "enabled": true,
@@ -407,7 +407,6 @@
     "securitymaxxing:ship-check",
     "securitymaxxing:threat-model",
     "securitymaxxing:vibe-check",
-    "session-start-hook",
     "small-business:ad-manager",
     "small-business:ap-processor",
     "small-business:brand-style",
@@ -474,7 +473,7 @@
     "website-design:web-review",
     "website-quality-checker:website-quality-checker"
   ],
-  "taken_at": "2026-12-14T21:14:38+00:00",
+  "taken_at": "2026-12-15T21:15:06+00:00",
   "tools": [
     "Agent",
     "Bash",
@@ -761,10 +760,6 @@
     "mcp__resumemaster__tailor_resume",
     "mcp__resumemaster__update_application_status",
     "mcp__resumemaster__update_profile",
-    "mcp__resumenext_resume_examples__find_resume_examples",
-    "mcp__resumenext_resume_examples__list_resume_templates",
-    "mcp__resumenext_resume_skills__check_resume_skills",
-    "mcp__resumenext_resume_skills__find_resume_skills",
     "mcp__slicktrip__add_flight_bucket_list",
     "mcp__slicktrip__add_hotel_bucket_list",
     "mcp__slicktrip__booking_options",
@@ -811,6 +806,7 @@
     "mcp__taste_engine__get_search_result",
     "mcp__taste_engine__get_skill",
     "mcp__taste_engine__get_verification",
+    "mcp__taste_engine__get_webapp_flow_steps",
     "mcp__taste_engine__list_brands",
     "mcp__taste_engine__list_extractions",
     "mcp__taste_engine__list_skills",

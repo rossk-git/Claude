@@ -1,8 +1,8 @@
 # env parity report
 
-_generated 2026-12-14T22:54:59+00:00 from: `cloud` (2026-12-14T21:14:38+00:00, 2.1.347 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-15T21:15:07+00:00 from: `cloud` (2026-12-15T21:15:06+00:00, 2.1.348 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
 
-## ❌ 504 thing(s) missing somewhere
+## ❌ 501 thing(s) missing somewhere
 
 
 ### plugins
@@ -453,10 +453,6 @@ _generated 2026-12-14T22:54:59+00:00 from: `cloud` (2026-12-14T21:14:38+00:00, 2
 | `mcp__resumemaster__tailor_resume` | cloud | **local-mac** |
 | `mcp__resumemaster__update_application_status` | cloud | **local-mac** |
 | `mcp__resumemaster__update_profile` | cloud | **local-mac** |
-| `mcp__resumenext_resume_examples__find_resume_examples` | cloud | **local-mac** |
-| `mcp__resumenext_resume_examples__list_resume_templates` | cloud | **local-mac** |
-| `mcp__resumenext_resume_skills__check_resume_skills` | cloud | **local-mac** |
-| `mcp__resumenext_resume_skills__find_resume_skills` | cloud | **local-mac** |
 | `mcp__slicktrip__add_flight_bucket_list` | cloud | **local-mac** |
 | `mcp__slicktrip__add_hotel_bucket_list` | cloud | **local-mac** |
 | `mcp__slicktrip__booking_options` | cloud | **local-mac** |
@@ -503,6 +499,7 @@ _generated 2026-12-14T22:54:59+00:00 from: `cloud` (2026-12-14T21:14:38+00:00, 2
 | `mcp__taste_engine__get_search_result` | cloud | **local-mac** |
 | `mcp__taste_engine__get_skill` | cloud | **local-mac** |
 | `mcp__taste_engine__get_verification` | cloud | **local-mac** |
+| `mcp__taste_engine__get_webapp_flow_steps` | cloud | **local-mac** |
 | `mcp__taste_engine__list_brands` | cloud | **local-mac** |
 | `mcp__taste_engine__list_extractions` | cloud | **local-mac** |
 | `mcp__taste_engine__list_skills` | cloud | **local-mac** |
@@ -541,6 +538,7 @@ _generated 2026-12-14T22:54:59+00:00 from: `cloud` (2026-12-14T21:14:38+00:00, 2
 
 ## ⚠️ heads up
 
+- plugin `security-guidance` versions differ: cloud=2.0.26, local-mac=2.0.25
 - mcp `plugin_github_github` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude` status differs: cloud=failed, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude_eu` status differs: cloud=failed, local-mac=needs_auth
