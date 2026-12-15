@@ -1,587 +1,615 @@
 # env parity report
 
-_generated 2026-12-15T21:15:07+00:00 from: `cloud` (2026-12-15T21:15:06+00:00, 2.1.348 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-15T22:48:25+00:00 from: `cloud` (2026-12-15T21:15:06+00:00, 2.1.348 (Claude Code)), `local-kais-macbook-air` (2026-12-15T22:48:24+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
 
-## ❌ 501 thing(s) missing somewhere
+## ❌ 528 thing(s) missing somewhere
 
 
 ### plugins
 
 | item | has it | missing in |
 |---|---|---|
-| `cc-plugin-agents-md` | local-mac | **cloud** |
-| `cc-plugin-easel` | local-mac | **cloud** |
-| `cc-plugin-plugin-authoring` | local-mac | **cloud** |
-| `cc-plugin-privacy` | local-mac | **cloud** |
-| `cc-plugin-telemetry` | local-mac | **cloud** |
-| `cc-plugin-verbs` | local-mac | **cloud** |
-| `cc-plugin-you-should-know` | local-mac | **cloud** |
-| `client-site-builder` | local-mac | **cloud** |
-| `dbt-myplant-style` | local-mac | **cloud** |
-| `design-kit` | local-mac | **cloud** |
-| `env-parity` | local-mac | **cloud** |
-| `impeccable-design` | local-mac | **cloud** |
-| `model-router` | local-mac | **cloud** |
-| `office-link` | local-mac | **cloud** |
-| `omega` | local-mac | **cloud** |
-| `palette-and-layout-references` | local-mac | **cloud** |
-| `plugin-scout` | local-mac | **cloud** |
-| `rp-character-voice` | local-mac | **cloud** |
-| `site-preflight` | local-mac | **cloud** |
-| `site-texture` | local-mac | **cloud** |
-| `world-builder` | local-mac | **cloud** |
-| `world-roleplay` | local-mac | **cloud** |
+| `cc-plugin-agents-md` | local-kais-macbook-air, local-mac | **cloud** |
+| `cc-plugin-easel` | local-mac | **cloud, local-kais-macbook-air** |
+| `cc-plugin-plugin-authoring` | local-kais-macbook-air, local-mac | **cloud** |
+| `cc-plugin-privacy` | local-kais-macbook-air, local-mac | **cloud** |
+| `cc-plugin-telemetry` | local-kais-macbook-air, local-mac | **cloud** |
+| `cc-plugin-verbs` | local-kais-macbook-air, local-mac | **cloud** |
+| `cc-plugin-you-should-know` | local-kais-macbook-air, local-mac | **cloud** |
+| `client-site-builder` | local-kais-macbook-air, local-mac | **cloud** |
+| `dbt-myplant-style` | local-kais-macbook-air, local-mac | **cloud** |
+| `design-kit` | local-kais-macbook-air, local-mac | **cloud** |
+| `env-parity` | local-kais-macbook-air, local-mac | **cloud** |
+| `impeccable-design` | local-kais-macbook-air, local-mac | **cloud** |
+| `model-router` | local-kais-macbook-air, local-mac | **cloud** |
+| `office-link` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega` | local-kais-macbook-air, local-mac | **cloud** |
+| `palette-and-layout-references` | local-kais-macbook-air, local-mac | **cloud** |
+| `plugin-scout` | local-kais-macbook-air, local-mac | **cloud** |
+| `rp-character-voice` | local-kais-macbook-air, local-mac | **cloud** |
+| `site-preflight` | local-kais-macbook-air, local-mac | **cloud** |
+| `site-texture` | local-kais-macbook-air, local-mac | **cloud** |
+| `world-builder` | local-kais-macbook-air, local-mac | **cloud** |
+| `world-roleplay` | local-kais-macbook-air, local-mac | **cloud** |
 
 ### mcp_servers
 
 | item | has it | missing in |
 |---|---|---|
-| `alltrails` | local-mac | **cloud** |
-| `booking_com` | local-mac | **cloud** |
-| `claude_docs` | local-mac | **cloud** |
-| `coursera` | local-mac | **cloud** |
-| `expedia` | local-mac | **cloud** |
-| `freehire` | local-mac | **cloud** |
-| `freehire_account` | local-mac | **cloud** |
-| `higgsfield` | local-mac | **cloud** |
-| `indeed` | local-mac | **cloud** |
-| `is_it_legit_by_m8ven` | local-mac | **cloud** |
-| `kiwi_com` | local-mac | **cloud** |
-| `lastminute_com` | local-mac | **cloud** |
-| `microsoft_365` | local-mac | **cloud** |
-| `pintrest` | local-mac | **cloud** |
-| `plugin_productivity_asana` | cloud | **local-mac** |
-| `plugin_small_business_docusign` | cloud | **local-mac** |
-| `plugin_small_business_hubspot` | cloud | **local-mac** |
-| `plugin_small_business_zoom` | cloud | **local-mac** |
-| `resumemaster` | local-mac | **cloud** |
-| `sentry` | local-mac | **cloud** |
-| `slicktrip` | local-mac | **cloud** |
-| `spotify` | local-mac | **cloud** |
-| `taste_engine` | local-mac | **cloud** |
-| `tavily` | local-mac | **cloud** |
-| `tldraw` | local-mac | **cloud** |
-| `tripadvisor` | local-mac | **cloud** |
-| `uber` | local-mac | **cloud** |
-| `uber_eats` | local-mac | **cloud** |
-| `ziprecruiter` | local-mac | **cloud** |
+| `alltrails` | local-kais-macbook-air, local-mac | **cloud** |
+| `booking_com` | local-kais-macbook-air, local-mac | **cloud** |
+| `claude_docs` | local-kais-macbook-air, local-mac | **cloud** |
+| `coursera` | local-kais-macbook-air, local-mac | **cloud** |
+| `expedia` | local-kais-macbook-air, local-mac | **cloud** |
+| `freehire` | local-kais-macbook-air, local-mac | **cloud** |
+| `freehire_account` | local-kais-macbook-air, local-mac | **cloud** |
+| `higgsfield` | local-kais-macbook-air, local-mac | **cloud** |
+| `indeed` | local-kais-macbook-air, local-mac | **cloud** |
+| `is_it_legit_by_m8ven` | local-kais-macbook-air, local-mac | **cloud** |
+| `kiwi_com` | local-kais-macbook-air, local-mac | **cloud** |
+| `lastminute_com` | local-kais-macbook-air, local-mac | **cloud** |
+| `microsoft_365` | local-kais-macbook-air, local-mac | **cloud** |
+| `pintrest` | local-kais-macbook-air, local-mac | **cloud** |
+| `plugin_productivity_asana` | cloud | **local-kais-macbook-air, local-mac** |
+| `plugin_small_business_docusign` | cloud | **local-kais-macbook-air, local-mac** |
+| `plugin_small_business_hubspot` | cloud | **local-kais-macbook-air, local-mac** |
+| `plugin_small_business_zoom` | cloud | **local-kais-macbook-air, local-mac** |
+| `resumemaster` | local-kais-macbook-air, local-mac | **cloud** |
+| `sentry` | local-kais-macbook-air, local-mac | **cloud** |
+| `slicktrip` | local-kais-macbook-air, local-mac | **cloud** |
+| `spotify` | local-kais-macbook-air, local-mac | **cloud** |
+| `taste_engine` | local-kais-macbook-air, local-mac | **cloud** |
+| `tavily` | local-kais-macbook-air, local-mac | **cloud** |
+| `tldraw` | local-kais-macbook-air, local-mac | **cloud** |
+| `tripadvisor` | local-kais-macbook-air, local-mac | **cloud** |
+| `uber` | local-kais-macbook-air, local-mac | **cloud** |
+| `uber_eats` | local-kais-macbook-air, local-mac | **cloud** |
+| `ziprecruiter` | local-kais-macbook-air, local-mac | **cloud** |
 
 ### skills
 
 | item | has it | missing in |
 |---|---|---|
-| `android-widget-builder` | local-mac | **cloud** |
-| `built-in-browser` | local-mac | **cloud** |
-| `chrome-browser` | local-mac | **cloud** |
-| `client-site-builder:client-site-builder` | local-mac | **cloud** |
-| `computer-use` | local-mac | **cloud** |
-| `dbt-myplant-style:dbt-myplant-style` | local-mac | **cloud** |
-| `deep-research` | local-mac | **cloud** |
-| `design-kit:impeccable` | local-mac | **cloud** |
-| `design-kit:site-preflight` | local-mac | **cloud** |
-| `design-kit:ui-ux-pro-max` | local-mac | **cloud** |
-| `docs` | local-mac | **cloud** |
-| `docx` | local-mac | **cloud** |
-| `env-parity:parity-check` | local-mac | **cloud** |
-| `env-parity:parity-schedule` | local-mac | **cloud** |
-| `google-workspace` | local-mac | **cloud** |
-| `impeccable-design:impeccable-design` | local-mac | **cloud** |
-| `import-memory` | local-mac | **cloud** |
-| `iphone-widget-builder` | local-mac | **cloud** |
-| `learn` | local-mac | **cloud** |
-| `model-router:model-router` | local-mac | **cloud** |
-| `morning` | local-mac | **cloud** |
-| `omega:changelog` | local-mac | **cloud** |
-| `omega:omega` | local-mac | **cloud** |
-| `omega:omega-build` | local-mac | **cloud** |
-| `omega:omega-explore` | local-mac | **cloud** |
-| `omega:omega-reflect` | local-mac | **cloud** |
-| `omega:omega-review` | local-mac | **cloud** |
-| `omega:omega-test` | local-mac | **cloud** |
-| `palette-and-layout-references:palette-and-layout-references` | local-mac | **cloud** |
-| `pdf` | local-mac | **cloud** |
-| `plugin-scout:scout` | local-mac | **cloud** |
-| `pptx` | local-mac | **cloud** |
-| `rp-character-voice:rp-character-voice` | local-mac | **cloud** |
-| `site-preflight:site-preflight` | local-mac | **cloud** |
-| `site-texture:site-texture` | local-mac | **cloud** |
-| `skill-creator` | local-mac | **cloud** |
-| `world-builder:world-builder` | local-mac | **cloud** |
-| `world-roleplay:world-roleplay` | local-mac | **cloud** |
-| `xlsx` | local-mac | **cloud** |
+| `android-widget-builder` | local-kais-macbook-air, local-mac | **cloud** |
+| `built-in-browser` | local-kais-macbook-air, local-mac | **cloud** |
+| `chrome-browser` | local-kais-macbook-air, local-mac | **cloud** |
+| `client-site-builder:client-site-builder` | local-kais-macbook-air, local-mac | **cloud** |
+| `computer-use` | local-kais-macbook-air, local-mac | **cloud** |
+| `dbt-myplant-style:dbt-myplant-style` | local-kais-macbook-air, local-mac | **cloud** |
+| `deep-research` | local-kais-macbook-air, local-mac | **cloud** |
+| `design-kit:impeccable` | local-kais-macbook-air, local-mac | **cloud** |
+| `design-kit:site-preflight` | local-kais-macbook-air, local-mac | **cloud** |
+| `design-kit:ui-ux-pro-max` | local-kais-macbook-air, local-mac | **cloud** |
+| `docs` | local-kais-macbook-air, local-mac | **cloud** |
+| `docx` | local-kais-macbook-air, local-mac | **cloud** |
+| `env-parity:parity-check` | local-kais-macbook-air, local-mac | **cloud** |
+| `env-parity:parity-schedule` | local-kais-macbook-air, local-mac | **cloud** |
+| `google-workspace` | local-kais-macbook-air, local-mac | **cloud** |
+| `impeccable-design:impeccable-design` | local-kais-macbook-air, local-mac | **cloud** |
+| `import-memory` | local-kais-macbook-air, local-mac | **cloud** |
+| `iphone-widget-builder` | local-kais-macbook-air, local-mac | **cloud** |
+| `learn` | local-kais-macbook-air, local-mac | **cloud** |
+| `model-router:model-router` | local-kais-macbook-air, local-mac | **cloud** |
+| `morning` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:changelog` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:omega` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:omega-build` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:omega-explore` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:omega-reflect` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:omega-review` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:omega-test` | local-kais-macbook-air, local-mac | **cloud** |
+| `palette-and-layout-references:palette-and-layout-references` | local-kais-macbook-air, local-mac | **cloud** |
+| `pdf` | local-kais-macbook-air, local-mac | **cloud** |
+| `plugin-scout:scout` | local-kais-macbook-air, local-mac | **cloud** |
+| `pptx` | local-kais-macbook-air, local-mac | **cloud** |
+| `rp-character-voice:rp-character-voice` | local-kais-macbook-air, local-mac | **cloud** |
+| `site-preflight:site-preflight` | local-kais-macbook-air, local-mac | **cloud** |
+| `site-texture:site-texture` | local-kais-macbook-air, local-mac | **cloud** |
+| `skill-creator` | local-kais-macbook-air, local-mac | **cloud** |
+| `world-builder:world-builder` | local-kais-macbook-air, local-mac | **cloud** |
+| `world-roleplay:world-roleplay` | local-kais-macbook-air, local-mac | **cloud** |
+| `xlsx` | local-kais-macbook-air, local-mac | **cloud** |
 
 ### agents
 
 | item | has it | missing in |
 |---|---|---|
-| `design-kit:impeccable-asset-producer` | local-mac | **cloud** |
-| `design-kit:impeccable-documenter` | local-mac | **cloud** |
-| `design-kit:impeccable-finish-reviewer` | local-mac | **cloud** |
-| `design-kit:impeccable-manual-edit-applier` | local-mac | **cloud** |
-| `omega:omega-builder` | local-mac | **cloud** |
-| `omega:omega-researcher` | local-mac | **cloud** |
-| `omega:omega-reviewer` | local-mac | **cloud** |
-| `omega:omega-tester` | local-mac | **cloud** |
+| `design-kit:impeccable-asset-producer` | local-kais-macbook-air, local-mac | **cloud** |
+| `design-kit:impeccable-documenter` | local-kais-macbook-air, local-mac | **cloud** |
+| `design-kit:impeccable-finish-reviewer` | local-kais-macbook-air, local-mac | **cloud** |
+| `design-kit:impeccable-manual-edit-applier` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:omega-builder` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:omega-researcher` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:omega-reviewer` | local-kais-macbook-air, local-mac | **cloud** |
+| `omega:omega-tester` | local-kais-macbook-air, local-mac | **cloud** |
 
 ### tools
 
 | item | has it | missing in |
 |---|---|---|
-| `CronCreate` | local-mac | **cloud** |
-| `CronDelete` | local-mac | **cloud** |
-| `CronList` | local-mac | **cloud** |
-| `DesignSync` | local-mac | **cloud** |
-| `EnterWorktree` | local-mac | **cloud** |
-| `ExitWorktree` | local-mac | **cloud** |
-| `ListAgents` | local-mac | **cloud** |
-| `ListConnectors` | cloud | **local-mac** |
-| `ListMcpResourcesTool` | local-mac | **cloud** |
-| `ListPlugins` | cloud | **local-mac** |
-| `ListSkills` | cloud | **local-mac** |
-| `McpTaskResumePolling` | cloud | **local-mac** |
-| `Monitor` | local-mac | **cloud** |
-| `ReadMcpResourceDirTool` | local-mac | **cloud** |
-| `ReadMcpResourceTool` | local-mac | **cloud** |
-| `RemoteTrigger` | local-mac | **cloud** |
-| `ReportFindings` | local-mac | **cloud** |
-| `ScheduleWakeup` | local-mac | **cloud** |
-| `SearchMcpRegistry` | cloud | **local-mac** |
-| `SearchSkills` | cloud | **local-mac** |
-| `SendMessage` | local-mac | **cloud** |
-| `TaskCreate` | cloud | **local-mac** |
-| `TaskGet` | cloud | **local-mac** |
-| `TaskList` | cloud | **local-mac** |
-| `TaskUpdate` | cloud | **local-mac** |
-| `WebFetch` | cloud | **local-mac** |
-| `mcp__booking_com__accommodations_details` | cloud | **local-mac** |
-| `mcp__booking_com__accommodations_room_search` | cloud | **local-mac** |
-| `mcp__booking_com__accommodations_search` | cloud | **local-mac** |
-| `mcp__booking_com__accommodations_search_headless` | cloud | **local-mac** |
-| `mcp__booking_com__answer_property_qa_by_ids_v2` | cloud | **local-mac** |
-| `mcp__booking_com__attractions_search` | cloud | **local-mac** |
-| `mcp__claude_artifacts__copy_asset` | cloud | **local-mac** |
-| `mcp__claude_artifacts__copy_file` | cloud | **local-mac** |
-| `mcp__claude_artifacts__create_folder` | cloud | **local-mac** |
-| `mcp__claude_artifacts__create_from_type` | cloud | **local-mac** |
-| `mcp__claude_artifacts__db_get` | cloud | **local-mac** |
-| `mcp__claude_artifacts__db_list` | cloud | **local-mac** |
-| `mcp__claude_artifacts__db_profiles` | cloud | **local-mac** |
-| `mcp__claude_artifacts__db_query` | cloud | **local-mac** |
-| `mcp__claude_artifacts__db_rules_get` | cloud | **local-mac** |
-| `mcp__claude_artifacts__db_str_replace` | cloud | **local-mac** |
-| `mcp__claude_artifacts__db_usage` | cloud | **local-mac** |
-| `mcp__claude_artifacts__db_whoami` | cloud | **local-mac** |
-| `mcp__claude_artifacts__db_write` | cloud | **local-mac** |
-| `mcp__claude_artifacts__db_write_files` | cloud | **local-mac** |
-| `mcp__claude_artifacts__declare_capabilities` | cloud | **local-mac** |
-| `mcp__claude_artifacts__delete_artifact` | cloud | **local-mac** |
-| `mcp__claude_artifacts__delete_asset` | cloud | **local-mac** |
-| `mcp__claude_artifacts__describe_capabilities` | cloud | **local-mac** |
-| `mcp__claude_artifacts__describe_type` | cloud | **local-mac** |
-| `mcp__claude_artifacts__edit_version` | cloud | **local-mac** |
-| `mcp__claude_artifacts__emulator_caller_answers` | cloud | **local-mac** |
-| `mcp__claude_artifacts__emulator_files` | cloud | **local-mac** |
-| `mcp__claude_artifacts__emulator_type_files` | cloud | **local-mac** |
-| `mcp__claude_artifacts__get_artifact` | cloud | **local-mac** |
-| `mcp__claude_artifacts__guide` | cloud | **local-mac** |
-| `mcp__claude_artifacts__list_artifacts` | cloud | **local-mac** |
-| `mcp__claude_artifacts__list_assets` | cloud | **local-mac** |
-| `mcp__claude_artifacts__list_files` | cloud | **local-mac** |
-| `mcp__claude_artifacts__list_folders` | cloud | **local-mac** |
-| `mcp__claude_artifacts__list_types` | cloud | **local-mac** |
-| `mcp__claude_artifacts__move_to_folder` | cloud | **local-mac** |
-| `mcp__claude_artifacts__pin_artifact` | cloud | **local-mac** |
-| `mcp__claude_artifacts__publish_files` | cloud | **local-mac** |
-| `mcp__claude_artifacts__publish_version` | cloud | **local-mac** |
-| `mcp__claude_artifacts__read_all_comments` | cloud | **local-mac** |
-| `mcp__claude_artifacts__read_artifact` | cloud | **local-mac** |
-| `mcp__claude_artifacts__read_asset` | cloud | **local-mac** |
-| `mcp__claude_artifacts__read_comments` | cloud | **local-mac** |
-| `mcp__claude_artifacts__read_declaration` | cloud | **local-mac** |
-| `mcp__claude_artifacts__read_file` | cloud | **local-mac** |
-| `mcp__claude_artifacts__read_shared_artifact` | cloud | **local-mac** |
-| `mcp__claude_artifacts__reply_comment` | cloud | **local-mac** |
-| `mcp__claude_artifacts__reply_shared_comment` | cloud | **local-mac** |
-| `mcp__claude_artifacts__resolve_comment` | cloud | **local-mac** |
-| `mcp__claude_artifacts__unpin_artifact` | cloud | **local-mac** |
-| `mcp__claude_artifacts__unwatch` | cloud | **local-mac** |
-| `mcp__claude_artifacts__upload_asset` | cloud | **local-mac** |
-| `mcp__claude_artifacts__watch` | cloud | **local-mac** |
-| `mcp__claude_docs__batch` | cloud | **local-mac** |
-| `mcp__claude_docs__create` | cloud | **local-mac** |
-| `mcp__claude_docs__delete` | cloud | **local-mac** |
-| `mcp__claude_docs__export` | cloud | **local-mac** |
-| `mcp__claude_docs__guide` | cloud | **local-mac** |
-| `mcp__claude_docs__query` | cloud | **local-mac** |
-| `mcp__claude_docs__read` | cloud | **local-mac** |
-| `mcp__claude_docs__update` | cloud | **local-mac** |
-| `mcp__coursera__execute_analytics_query` | cloud | **local-mac** |
-| `mcp__coursera__get_course_material` | cloud | **local-mac** |
-| `mcp__coursera__list_enterprise_organizations` | cloud | **local-mac** |
-| `mcp__coursera__search_courses` | cloud | **local-mac** |
-| `mcp__coursera__search_hands_on_learning` | cloud | **local-mac** |
-| `mcp__coursera__search_videos` | cloud | **local-mac** |
-| `mcp__freehire_account__add_cv` | cloud | **local-mac** |
-| `mcp__freehire_account__apply_job` | cloud | **local-mac** |
-| `mcp__freehire_account__auto_apply_get` | cloud | **local-mac** |
-| `mcp__freehire_account__auto_apply_list` | cloud | **local-mac** |
-| `mcp__freehire_account__auto_apply_review` | cloud | **local-mac** |
-| `mcp__freehire_account__auto_apply_start` | cloud | **local-mac** |
-| `mcp__freehire_account__call_tool` | cloud | **local-mac** |
-| `mcp__freehire_account__check_jobs_open` | cloud | **local-mac** |
-| `mcp__freehire_account__facets` | cloud | **local-mac** |
-| `mcp__freehire_account__fetch` | cloud | **local-mac** |
-| `mcp__freehire_account__find_tools` | cloud | **local-mac** |
-| `mcp__freehire_account__get_company` | cloud | **local-mac** |
-| `mcp__freehire_account__get_job` | cloud | **local-mac** |
-| `mcp__freehire_account__get_plan` | cloud | **local-mac** |
-| `mcp__freehire_account__get_profile` | cloud | **local-mac** |
-| `mcp__freehire_account__get_setup_status` | cloud | **local-mac** |
-| `mcp__freehire_account__job_market_stats` | cloud | **local-mac** |
-| `mcp__freehire_account__list_filter_values` | cloud | **local-mac** |
-| `mcp__freehire_account__list_subscriptions` | cloud | **local-mac** |
-| `mcp__freehire_account__list_unread_mail` | cloud | **local-mac** |
-| `mcp__freehire_account__market_fit` | cloud | **local-mac** |
-| `mcp__freehire_account__my_jobs` | cloud | **local-mac** |
-| `mcp__freehire_account__report_problem` | cloud | **local-mac** |
-| `mcp__freehire_account__salary_stats` | cloud | **local-mac** |
-| `mcp__freehire_account__save_job` | cloud | **local-mac** |
-| `mcp__freehire_account__screening_answers_get` | cloud | **local-mac** |
-| `mcp__freehire_account__search` | cloud | **local-mac** |
-| `mcp__freehire_account__search_companies` | cloud | **local-mac** |
-| `mcp__freehire_account__search_jobs` | cloud | **local-mac** |
-| `mcp__freehire_account__similar_jobs` | cloud | **local-mac** |
-| `mcp__freehire_account__subscribe` | cloud | **local-mac** |
-| `mcp__freehire_account__subscription_updates` | cloud | **local-mac** |
-| `mcp__freehire_account__suggest_dictionary_term` | cloud | **local-mac** |
-| `mcp__freehire_account__track_job` | cloud | **local-mac** |
-| `mcp__freehire_account__update_profile` | cloud | **local-mac** |
-| `mcp__gmail__apply_sensitive_message_label` | cloud | **local-mac** |
-| `mcp__gmail__apply_sensitive_thread_label` | cloud | **local-mac** |
-| `mcp__gmail__create_draft` | cloud | **local-mac** |
-| `mcp__gmail__create_label` | cloud | **local-mac** |
-| `mcp__gmail__delete_draft` | cloud | **local-mac** |
-| `mcp__gmail__delete_label` | cloud | **local-mac** |
-| `mcp__gmail__download_gmail_attachment` | cloud | **local-mac** |
-| `mcp__gmail__forward` | cloud | **local-mac** |
-| `mcp__gmail__get_draft` | cloud | **local-mac** |
-| `mcp__gmail__get_message` | cloud | **local-mac** |
-| `mcp__gmail__get_thread` | cloud | **local-mac** |
-| `mcp__gmail__label_message` | cloud | **local-mac** |
-| `mcp__gmail__label_thread` | cloud | **local-mac** |
-| `mcp__gmail__list_drafts` | cloud | **local-mac** |
-| `mcp__gmail__list_labels` | cloud | **local-mac** |
-| `mcp__gmail__mark_message_spam` | cloud | **local-mac** |
-| `mcp__gmail__mark_thread_spam` | cloud | **local-mac** |
-| `mcp__gmail__reply` | cloud | **local-mac** |
-| `mcp__gmail__search_threads` | cloud | **local-mac** |
-| `mcp__gmail__send_message` | cloud | **local-mac** |
-| `mcp__gmail__trash_message` | cloud | **local-mac** |
-| `mcp__gmail__trash_thread` | cloud | **local-mac** |
-| `mcp__gmail__unlabel_message` | cloud | **local-mac** |
-| `mcp__gmail__unlabel_thread` | cloud | **local-mac** |
-| `mcp__gmail__unmark_message_spam` | cloud | **local-mac** |
-| `mcp__gmail__unmark_thread_spam` | cloud | **local-mac** |
-| `mcp__gmail__untrash_message` | cloud | **local-mac** |
-| `mcp__gmail__untrash_thread` | cloud | **local-mac** |
-| `mcp__gmail__update_draft` | cloud | **local-mac** |
-| `mcp__gmail__update_label` | cloud | **local-mac** |
-| `mcp__gmail__update_message_labels` | cloud | **local-mac** |
-| `mcp__google_drive__copy_file` | cloud | **local-mac** |
-| `mcp__google_drive__create_file` | cloud | **local-mac** |
-| `mcp__google_drive__download_file_content` | cloud | **local-mac** |
-| `mcp__google_drive__get_file_metadata` | cloud | **local-mac** |
-| `mcp__google_drive__get_file_permissions` | cloud | **local-mac** |
-| `mcp__google_drive__get_shared_drive_metadata` | cloud | **local-mac** |
-| `mcp__google_drive__list_file_revisions` | cloud | **local-mac** |
-| `mcp__google_drive__list_recent_files` | cloud | **local-mac** |
-| `mcp__google_drive__list_shared_drives` | cloud | **local-mac** |
-| `mcp__google_drive__read_file_content` | cloud | **local-mac** |
-| `mcp__google_drive__request_access` | cloud | **local-mac** |
-| `mcp__google_drive__search_files` | cloud | **local-mac** |
-| `mcp__google_drive__share_file` | cloud | **local-mac** |
-| `mcp__google_drive__trash_file` | cloud | **local-mac** |
-| `mcp__google_drive__update_file` | cloud | **local-mac** |
-| `mcp__hearthbot__close_decision` | cloud | **local-mac** |
-| `mcp__hearthbot__connect_device` | cloud | **local-mac** |
-| `mcp__hearthbot__edit_message` | cloud | **local-mac** |
-| `mcp__hearthbot__list_devices` | cloud | **local-mac** |
-| `mcp__hearthbot__list_original_project` | cloud | **local-mac** |
-| `mcp__hearthbot__list_project_artifacts` | cloud | **local-mac** |
-| `mcp__hearthbot__list_prs` | cloud | **local-mac** |
-| `mcp__hearthbot__list_threads` | cloud | **local-mac** |
-| `mcp__hearthbot__mark_draft_sent` | cloud | **local-mac** |
-| `mcp__hearthbot__message_coordinator` | cloud | **local-mac** |
-| `mcp__hearthbot__message_thread` | cloud | **local-mac** |
-| `mcp__hearthbot__no_reply_needed` | cloud | **local-mac** |
-| `mcp__hearthbot__post_message` | cloud | **local-mac** |
-| `mcp__hearthbot__post_widget` | cloud | **local-mac** |
-| `mcp__hearthbot__react` | cloud | **local-mac** |
-| `mcp__hearthbot__read_messages_by_id` | cloud | **local-mac** |
-| `mcp__hearthbot__read_original_project_chat` | cloud | **local-mac** |
-| `mcp__hearthbot__read_project_chat` | cloud | **local-mac** |
-| `mcp__hearthbot__read_thread` | cloud | **local-mac** |
-| `mcp__hearthbot__remote_control_status` | cloud | **local-mac** |
-| `mcp__hearthbot__rename_thread` | cloud | **local-mac** |
-| `mcp__hearthbot__request_decision` | cloud | **local-mac** |
-| `mcp__hearthbot__set_effort_level` | cloud | **local-mac** |
-| `mcp__hearthbot__set_thread_reminder` | cloud | **local-mac** |
-| `mcp__hearthbot__set_thread_resolved` | cloud | **local-mac** |
-| `mcp__hearthbot__show_helpline_card` | cloud | **local-mac** |
-| `mcp__hearthbot__start_remote_control` | cloud | **local-mac** |
-| `mcp__hearthbot__stop_remote_control` | cloud | **local-mac** |
-| `mcp__hearthbot__suggest_connectors` | cloud | **local-mac** |
-| `mcp__hearthbot__switch_model` | cloud | **local-mac** |
-| `mcp__hearthbot__unreact` | cloud | **local-mac** |
-| `mcp__hearthbot__update_progress_checklist` | cloud | **local-mac** |
-| `mcp__indeed__get_company_data` | cloud | **local-mac** |
-| `mcp__indeed__get_job_details` | cloud | **local-mac** |
-| `mcp__indeed__get_resume` | cloud | **local-mac** |
-| `mcp__indeed__search_jobs` | cloud | **local-mac** |
-| `mcp__is_it_legit_by_m8ven__check_brand` | cloud | **local-mac** |
-| `mcp__is_it_legit_by_m8ven__report_experience` | cloud | **local-mac** |
-| `mcp__is_it_legit_by_m8ven__suggest_brand` | cloud | **local-mac** |
-| `mcp__memory__memory_append` | cloud | **local-mac** |
-| `mcp__memory__memory_delete` | cloud | **local-mac** |
-| `mcp__memory__memory_list` | cloud | **local-mac** |
-| `mcp__memory__memory_read` | cloud | **local-mac** |
-| `mcp__memory__memory_str_replace` | cloud | **local-mac** |
-| `mcp__memory__memory_write` | cloud | **local-mac** |
-| `mcp__plugin_claude_bridge_chrome_devtools__click` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__close_page` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__drag` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__emulate` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__evaluate_script` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__fill` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__fill_form` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__get_console_message` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__get_network_request` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__handle_dialog` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__hover` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__lighthouse_audit` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__list_console_messages` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__list_network_requests` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__list_pages` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__navigate_page` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__new_page` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__performance_analyze_insight` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__performance_start_trace` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__performance_stop_trace` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__press_key` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__resize_page` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__select_page` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__take_heapsnapshot` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__take_screenshot` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__take_snapshot` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__type_text` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__upload_file` | local-mac | **cloud** |
-| `mcp__plugin_claude_bridge_chrome_devtools__wait_for` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__create_directory` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__edit_block` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__force_terminate` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__get_config` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__get_file_info` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__get_more_search_results` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__get_recent_tool_calls` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__get_usage_stats` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__give_feedback_to_desktop_commander` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__interact_with_process` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__kill_process` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__list_directory` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__list_processes` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__list_searches` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__list_sessions` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__move_file` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__read_file` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__read_multiple_files` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__read_process_output` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__set_config_value` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__start_process` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__start_search` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__stop_search` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__write_file` | local-mac | **cloud** |
-| `mcp__plugin_desktop_commander_desktop_commander__write_pdf` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_click` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_close` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_console_messages` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_drag` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_drop` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_emulate_media` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_evaluate` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_file_upload` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_fill_form` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_find` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_handle_dialog` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_hover` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_navigate` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_navigate_back` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_network_request` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_network_requests` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_press_key` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_resize` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_run_code_unsafe` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_select_option` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_snapshot` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_tabs` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_take_screenshot` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_type` | local-mac | **cloud** |
-| `mcp__plugin_playwright_playwright__browser_wait_for` | local-mac | **cloud** |
-| `mcp__plugin_resumenext_resume_examples_resumenext_resume_examples__find_resume_examples` | local-mac | **cloud** |
-| `mcp__plugin_resumenext_resume_examples_resumenext_resume_examples__list_resume_templates` | local-mac | **cloud** |
-| `mcp__plugin_resumenext_resume_skills_resumenext_resume_skills__check_resume_skills` | local-mac | **cloud** |
-| `mcp__plugin_resumenext_resume_skills_resumenext_resume_skills__find_resume_skills` | local-mac | **cloud** |
-| `mcp__plugin_small_business_google_calendar__create_event` | local-mac | **cloud** |
-| `mcp__plugin_small_business_google_calendar__delete_event` | local-mac | **cloud** |
-| `mcp__plugin_small_business_google_calendar__get_event` | local-mac | **cloud** |
-| `mcp__plugin_small_business_google_calendar__list_calendars` | local-mac | **cloud** |
-| `mcp__plugin_small_business_google_calendar__list_events` | local-mac | **cloud** |
-| `mcp__plugin_small_business_google_calendar__respond_to_event` | local-mac | **cloud** |
-| `mcp__plugin_small_business_google_calendar__search_events` | local-mac | **cloud** |
-| `mcp__plugin_small_business_google_calendar__suggest_time` | local-mac | **cloud** |
-| `mcp__plugin_small_business_google_calendar__update_event` | local-mac | **cloud** |
-| `mcp__resumemaster__generate_cover_letter` | cloud | **local-mac** |
-| `mcp__resumemaster__get_job` | cloud | **local-mac** |
-| `mcp__resumemaster__get_profile` | cloud | **local-mac** |
-| `mcp__resumemaster__get_resume` | cloud | **local-mac** |
-| `mcp__resumemaster__import_job` | cloud | **local-mac** |
-| `mcp__resumemaster__import_resume` | cloud | **local-mac** |
-| `mcp__resumemaster__list_applications` | cloud | **local-mac** |
-| `mcp__resumemaster__list_resumes` | cloud | **local-mac** |
-| `mcp__resumemaster__match_job` | cloud | **local-mac** |
-| `mcp__resumemaster__prepare_application` | cloud | **local-mac** |
-| `mcp__resumemaster__search_jobs` | cloud | **local-mac** |
-| `mcp__resumemaster__tailor_resume` | cloud | **local-mac** |
-| `mcp__resumemaster__update_application_status` | cloud | **local-mac** |
-| `mcp__resumemaster__update_profile` | cloud | **local-mac** |
-| `mcp__slicktrip__add_flight_bucket_list` | cloud | **local-mac** |
-| `mcp__slicktrip__add_hotel_bucket_list` | cloud | **local-mac** |
-| `mcp__slicktrip__booking_options` | cloud | **local-mac** |
-| `mcp__slicktrip__check_my_watches` | cloud | **local-mac** |
-| `mcp__slicktrip__explore_destinations` | cloud | **local-mac** |
-| `mcp__slicktrip__find_places` | cloud | **local-mac** |
-| `mcp__slicktrip__flight_lookup` | cloud | **local-mac** |
-| `mcp__slicktrip__get_account` | cloud | **local-mac** |
-| `mcp__slicktrip__handoff_link` | cloud | **local-mac** |
-| `mcp__slicktrip__hotel_booking_options` | cloud | **local-mac** |
-| `mcp__slicktrip__hotel_details` | cloud | **local-mac** |
-| `mcp__slicktrip__hotel_price_calendar` | cloud | **local-mac** |
-| `mcp__slicktrip__price_calendar` | cloud | **local-mac** |
-| `mcp__slicktrip__recent_deals` | cloud | **local-mac** |
-| `mcp__slicktrip__route_airlines` | cloud | **local-mac** |
-| `mcp__slicktrip__search_flights` | cloud | **local-mac** |
-| `mcp__slicktrip__search_hotels` | cloud | **local-mac** |
-| `mcp__slicktrip__search_return_flights` | cloud | **local-mac** |
-| `mcp__slicktrip__seat_availability` | cloud | **local-mac** |
-| `mcp__slicktrip__share_feedback` | cloud | **local-mac** |
-| `mcp__slicktrip__track_flight` | cloud | **local-mac** |
-| `mcp__slicktrip__track_hotel` | cloud | **local-mac** |
-| `mcp__slicktrip__track_seats` | cloud | **local-mac** |
-| `mcp__slicktrip__update_account` | cloud | **local-mac** |
-| `mcp__slicktrip__watch_change` | cloud | **local-mac** |
-| `mcp__slicktrip__watch_details` | cloud | **local-mac** |
-| `mcp__slicktrip__watch_list` | cloud | **local-mac** |
-| `mcp__slicktrip__watch_stop` | cloud | **local-mac** |
-| `mcp__spotify__generate_playlist` | cloud | **local-mac** |
-| `mcp__spotify__get_currently_playing` | cloud | **local-mac** |
-| `mcp__spotify__remove_from_library` | cloud | **local-mac** |
-| `mcp__spotify__save_to_library` | cloud | **local-mac** |
-| `mcp__spotify__search` | cloud | **local-mac** |
-| `mcp__taste_engine__add_brand_source` | cloud | **local-mac** |
-| `mcp__taste_engine__create_brand` | cloud | **local-mac** |
-| `mcp__taste_engine__extract_brand_asset` | cloud | **local-mac** |
-| `mcp__taste_engine__extract_brand_kit` | cloud | **local-mac** |
-| `mcp__taste_engine__extract_photography` | cloud | **local-mac** |
-| `mcp__taste_engine__extract_website` | cloud | **local-mac** |
-| `mcp__taste_engine__get_account` | cloud | **local-mac** |
-| `mcp__taste_engine__get_brand_foundation` | cloud | **local-mac** |
-| `mcp__taste_engine__get_deck_slides` | cloud | **local-mac** |
-| `mcp__taste_engine__get_extraction` | cloud | **local-mac** |
-| `mcp__taste_engine__get_search_result` | cloud | **local-mac** |
-| `mcp__taste_engine__get_skill` | cloud | **local-mac** |
-| `mcp__taste_engine__get_verification` | cloud | **local-mac** |
-| `mcp__taste_engine__get_webapp_flow_steps` | cloud | **local-mac** |
-| `mcp__taste_engine__list_brands` | cloud | **local-mac** |
-| `mcp__taste_engine__list_extractions` | cloud | **local-mac** |
-| `mcp__taste_engine__list_skills` | cloud | **local-mac** |
-| `mcp__taste_engine__list_verifications` | cloud | **local-mac** |
-| `mcp__taste_engine__remove_brand_source` | cloud | **local-mac** |
-| `mcp__taste_engine__search` | cloud | **local-mac** |
-| `mcp__taste_engine__send_feedback` | cloud | **local-mac** |
-| `mcp__taste_engine__verify_brand_adherence` | cloud | **local-mac** |
-| `mcp__tldraw__exec` | cloud | **local-mac** |
-| `mcp__tldraw__search` | cloud | **local-mac** |
-| `mcp__tripadvisor__compare_hotels` | cloud | **local-mac** |
-| `mcp__tripadvisor__hotel_details` | cloud | **local-mac** |
-| `mcp__tripadvisor__search_hotels` | cloud | **local-mac** |
-| `mcp__uber__get_estimates_between_two_locations_claude` | cloud | **local-mac** |
-| `mcp__uber_eats__publish_analytics` | cloud | **local-mac** |
-| `mcp__uber_eats__search` | cloud | **local-mac** |
-| `mcp__ziprecruiter__connect_account` | cloud | **local-mac** |
-| `mcp__ziprecruiter__connection_status` | cloud | **local-mac** |
-| `mcp__ziprecruiter__create_application` | cloud | **local-mac** |
-| `mcp__ziprecruiter__get_profile` | cloud | **local-mac** |
-| `mcp__ziprecruiter__get_resume` | cloud | **local-mac** |
-| `mcp__ziprecruiter__search_jobs` | cloud | **local-mac** |
-| `mcp__ziprecruiter__submit_application` | cloud | **local-mac** |
-| `mcp__ziprecruiter__update_profile` | cloud | **local-mac** |
-| `mcp__ziprecruiter__upload_resume` | cloud | **local-mac** |
-| `propose_skills` | cloud | **local-mac** |
+| `CronCreate` | local-kais-macbook-air, local-mac | **cloud** |
+| `CronDelete` | local-kais-macbook-air, local-mac | **cloud** |
+| `CronList` | local-kais-macbook-air, local-mac | **cloud** |
+| `DesignSync` | local-kais-macbook-air, local-mac | **cloud** |
+| `EnterWorktree` | local-kais-macbook-air, local-mac | **cloud** |
+| `ExitWorktree` | local-kais-macbook-air, local-mac | **cloud** |
+| `ListAgents` | local-kais-macbook-air, local-mac | **cloud** |
+| `ListConnectors` | cloud | **local-kais-macbook-air, local-mac** |
+| `ListMcpResourcesTool` | local-kais-macbook-air, local-mac | **cloud** |
+| `ListPlugins` | cloud | **local-kais-macbook-air, local-mac** |
+| `ListSkills` | cloud | **local-kais-macbook-air, local-mac** |
+| `McpTaskResumePolling` | cloud | **local-kais-macbook-air, local-mac** |
+| `Monitor` | local-kais-macbook-air, local-mac | **cloud** |
+| `ReadMcpResourceDirTool` | local-kais-macbook-air, local-mac | **cloud** |
+| `ReadMcpResourceTool` | local-kais-macbook-air, local-mac | **cloud** |
+| `RemoteTrigger` | local-kais-macbook-air, local-mac | **cloud** |
+| `ReportFindings` | local-kais-macbook-air, local-mac | **cloud** |
+| `ScheduleWakeup` | local-kais-macbook-air, local-mac | **cloud** |
+| `SearchMcpRegistry` | cloud | **local-kais-macbook-air, local-mac** |
+| `SearchSkills` | cloud | **local-kais-macbook-air, local-mac** |
+| `SendMessage` | local-kais-macbook-air, local-mac | **cloud** |
+| `TaskCreate` | cloud | **local-kais-macbook-air, local-mac** |
+| `TaskGet` | cloud | **local-kais-macbook-air, local-mac** |
+| `TaskList` | cloud | **local-kais-macbook-air, local-mac** |
+| `TaskUpdate` | cloud | **local-kais-macbook-air, local-mac** |
+| `WebFetch` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__booking_com__accommodations_details` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__booking_com__accommodations_room_search` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__booking_com__accommodations_search` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__booking_com__accommodations_search_headless` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__booking_com__answer_property_qa_by_ids_v2` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__booking_com__attractions_search` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__claude_artifacts__copy_asset` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__copy_file` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__create_folder` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__create_from_type` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__db_get` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__db_list` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__db_profiles` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__db_query` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__db_rules_get` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__db_str_replace` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__db_usage` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__db_whoami` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__db_write` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__db_write_files` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__declare_capabilities` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__delete_artifact` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__delete_asset` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__describe_capabilities` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__describe_type` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__edit_version` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__emulator_caller_answers` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__emulator_files` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__emulator_type_files` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__get_artifact` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__guide` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__list_artifacts` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__list_assets` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__list_files` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__list_folders` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__list_types` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__move_to_folder` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__pin_artifact` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__publish_files` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__publish_version` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__read_all_comments` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__read_artifact` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__read_asset` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__read_comments` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__read_declaration` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__read_file` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__read_shared_artifact` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__reply_comment` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__reply_shared_comment` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__resolve_comment` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__unpin_artifact` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__unwatch` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__upload_asset` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_artifacts__watch` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__claude_docs__batch` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__claude_docs__create` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__claude_docs__delete` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__claude_docs__export` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__claude_docs__guide` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__claude_docs__query` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__claude_docs__read` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__claude_docs__update` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__coursera__execute_analytics_query` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__coursera__get_course_material` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__coursera__list_enterprise_organizations` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__coursera__search_courses` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__coursera__search_hands_on_learning` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__coursera__search_videos` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__freehire_account__add_cv` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__apply_job` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__auto_apply_get` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__auto_apply_list` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__auto_apply_review` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__auto_apply_start` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__call_tool` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__check_jobs_open` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__facets` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__fetch` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__find_tools` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__get_company` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__get_job` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__get_plan` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__get_profile` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__get_setup_status` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__job_market_stats` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__list_filter_values` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__list_subscriptions` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__list_unread_mail` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__market_fit` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__my_jobs` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__report_problem` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__salary_stats` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__save_job` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__screening_answers_get` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__search` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__search_companies` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__search_jobs` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__similar_jobs` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__subscribe` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__subscription_updates` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__suggest_dictionary_term` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__track_job` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__update_profile` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__apply_sensitive_message_label` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__apply_sensitive_thread_label` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__create_draft` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__create_label` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__delete_draft` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__delete_label` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__download_gmail_attachment` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__forward` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__get_draft` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__get_message` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__get_thread` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__label_message` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__label_thread` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__list_drafts` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__list_labels` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__mark_message_spam` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__mark_thread_spam` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__reply` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__search_threads` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__send_message` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__trash_message` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__trash_thread` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__unlabel_message` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__unlabel_thread` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__unmark_message_spam` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__unmark_thread_spam` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__untrash_message` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__untrash_thread` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__update_draft` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__update_label` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__gmail__update_message_labels` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__copy_file` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__create_file` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__download_file_content` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__get_file_metadata` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__get_file_permissions` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__get_shared_drive_metadata` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__list_file_revisions` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__list_recent_files` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__list_shared_drives` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__read_file_content` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__request_access` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__search_files` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__share_file` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__trash_file` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__google_drive__update_file` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__hearthbot__close_decision` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__connect_device` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__edit_message` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__list_devices` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__list_original_project` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__list_project_artifacts` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__list_prs` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__list_threads` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__mark_draft_sent` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__message_coordinator` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__message_thread` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__no_reply_needed` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__post_message` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__post_widget` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__react` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__read_messages_by_id` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__read_original_project_chat` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__read_project_chat` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__read_thread` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__remote_control_status` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__rename_thread` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__request_decision` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__set_effort_level` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__set_thread_reminder` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__set_thread_resolved` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__show_helpline_card` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__start_remote_control` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__stop_remote_control` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__suggest_connectors` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__switch_model` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__unreact` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__hearthbot__update_progress_checklist` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__indeed__get_company_data` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__indeed__get_job_details` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__indeed__get_resume` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__indeed__search_jobs` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__is_it_legit_by_m8ven__check_brand` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__is_it_legit_by_m8ven__report_experience` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__is_it_legit_by_m8ven__suggest_brand` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__memory__memory_append` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__memory__memory_delete` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__memory__memory_list` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__memory__memory_read` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__memory__memory_str_replace` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__memory__memory_write` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__plugin_claude_bridge_chrome_devtools__click` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__close_page` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__drag` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__emulate` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__evaluate_script` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__fill` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__fill_form` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__get_console_message` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__get_network_request` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__handle_dialog` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__hover` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__lighthouse_audit` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__list_console_messages` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__list_network_requests` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__list_pages` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__navigate_page` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__new_page` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__performance_analyze_insight` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__performance_start_trace` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__performance_stop_trace` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__press_key` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__resize_page` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__select_page` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__take_heapsnapshot` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__take_screenshot` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__take_snapshot` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__type_text` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__upload_file` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_claude_bridge_chrome_devtools__wait_for` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__create_directory` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__edit_block` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__force_terminate` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__get_config` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__get_file_info` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__get_more_search_results` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__get_recent_tool_calls` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__get_usage_stats` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__give_feedback_to_desktop_commander` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__interact_with_process` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__kill_process` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__list_directory` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__list_processes` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__list_searches` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__list_sessions` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__move_file` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__read_file` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__read_multiple_files` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__read_process_output` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__set_config_value` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__start_process` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__start_search` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__stop_search` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__write_file` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_desktop_commander_desktop_commander__write_pdf` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_click` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_close` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_console_messages` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_drag` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_drop` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_emulate_media` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_evaluate` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_file_upload` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_fill_form` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_find` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_handle_dialog` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_hover` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_navigate` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_navigate_back` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_network_request` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_network_requests` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_press_key` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_resize` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_run_code_unsafe` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_select_option` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_snapshot` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_tabs` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_take_screenshot` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_type` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_playwright_playwright__browser_wait_for` | local-kais-macbook-air, local-mac | **cloud** |
+| `mcp__plugin_resumenext_resume_examples_resumenext_resume_examples__find_resume_examples` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_resumenext_resume_examples_resumenext_resume_examples__list_resume_templates` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_resumenext_resume_skills_resumenext_resume_skills__check_resume_skills` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_resumenext_resume_skills_resumenext_resume_skills__find_resume_skills` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_small_business_google_calendar__create_event` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_small_business_google_calendar__delete_event` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_small_business_google_calendar__get_event` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_small_business_google_calendar__list_calendars` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_small_business_google_calendar__list_events` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_small_business_google_calendar__respond_to_event` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_small_business_google_calendar__search_events` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_small_business_google_calendar__suggest_time` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_small_business_google_calendar__update_event` | local-mac | **cloud, local-kais-macbook-air** |
+| `mcp__plugin_small_business_shopify__create-digital-product` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__create_store` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__find-sample-product` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__find_mock_shop_catalogs` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__get-digital-product` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__graphql_mutation` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__graphql_query` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__graphql_schema` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__import_mock_shop` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__open-digital-products-install` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__publish-digital-product` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__search-collective-product-candidates` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__search_docs_chunks` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__show-collective-products` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__store_info` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__switch-shop` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__theme_bash` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__theme_commit` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__theme_publish` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__theme_screenshot` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__upload-digital-product-file` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__upload_file` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__plugin_small_business_shopify__use_skill` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__resumemaster__generate_cover_letter` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__get_job` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__get_profile` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__get_resume` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__import_job` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__import_resume` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__list_applications` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__list_resumes` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__match_job` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__prepare_application` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__search_jobs` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__tailor_resume` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__update_application_status` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__update_profile` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumenext_resume_examples__find_resume_examples` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__resumenext_resume_examples__list_resume_templates` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__resumenext_resume_skills__check_resume_skills` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__resumenext_resume_skills__find_resume_skills` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__slicktrip__add_flight_bucket_list` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__add_hotel_bucket_list` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__booking_options` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__check_my_watches` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__explore_destinations` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__find_places` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__flight_lookup` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__get_account` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__handoff_link` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__hotel_booking_options` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__hotel_details` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__hotel_price_calendar` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__price_calendar` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__recent_deals` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__route_airlines` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__search_flights` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__search_hotels` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__search_return_flights` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__seat_availability` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__share_feedback` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__track_flight` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__track_hotel` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__track_seats` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__update_account` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__watch_change` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__watch_details` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__watch_list` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__slicktrip__watch_stop` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__generate_playlist` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__get_currently_playing` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__remove_from_library` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__save_to_library` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__search` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__add_brand_source` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__create_brand` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__extract_brand_asset` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__extract_brand_kit` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__extract_photography` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__extract_website` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__get_account` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__get_brand_foundation` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__get_deck_slides` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__get_extraction` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__get_search_result` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__get_skill` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__get_verification` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__get_webapp_flow_steps` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__list_brands` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__list_extractions` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__list_skills` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__list_verifications` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__remove_brand_source` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__search` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__send_feedback` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__taste_engine__verify_brand_adherence` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__tldraw__exec` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__tldraw__search` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__tripadvisor__compare_hotels` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__tripadvisor__hotel_details` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__tripadvisor__search_hotels` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__uber__get_estimates_between_two_locations_claude` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__uber_eats__publish_analytics` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__uber_eats__search` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__ziprecruiter__connect_account` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__ziprecruiter__connection_status` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__ziprecruiter__create_application` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__ziprecruiter__get_profile` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__ziprecruiter__get_resume` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__ziprecruiter__search_jobs` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__ziprecruiter__submit_application` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__ziprecruiter__update_profile` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__ziprecruiter__upload_resume` | cloud, local-kais-macbook-air | **local-mac** |
+| `propose_skills` | cloud | **local-kais-macbook-air, local-mac** |
 
 ### cli
 
 | item | has it | missing in |
 |---|---|---|
-| `bun` | cloud | **local-mac** |
-| `gh` | cloud | **local-mac** |
-| `rg` | cloud | **local-mac** |
-| `uv` | cloud | **local-mac** |
+| `bun` | cloud | **local-kais-macbook-air, local-mac** |
+| `gh` | cloud | **local-kais-macbook-air, local-mac** |
+| `rg` | cloud | **local-kais-macbook-air, local-mac** |
+| `uv` | cloud | **local-kais-macbook-air, local-mac** |
 
 ## ⚠️ heads up
 
-- plugin `security-guidance` versions differ: cloud=2.0.26, local-mac=2.0.25
-- mcp `plugin_github_github` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_product_management_amplitude` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_product_management_amplitude_eu` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_product_management_figma` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_product_management_fireflies` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_product_management_intercom` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_product_management_pendo` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_product_management_similarweb` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_productivity_atlassian` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_productivity_clickup` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_productivity_linear` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_resumenext_resume_examples_resumenext_resume_examples` status differs: cloud=failed, local-mac=connected
-- mcp `plugin_resumenext_resume_skills_resumenext_resume_skills` status differs: cloud=failed, local-mac=connected
-- mcp `plugin_small_business_airwallex` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_apollo_io` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_atlassian` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_canva` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_clay` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_emergent` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_expensify` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_gusto` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_intuit_mailchimp` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_intuit_quickbooks` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_monday_com` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_myob` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_notion` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_paypal` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_ramp` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_ringex_chat` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_shopify` status differs: cloud=failed, local-mac=connected
-- mcp `plugin_small_business_slack` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_square` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_stripe` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_tiktok` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_trello` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_wix` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_xero` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_zapier` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_zoho_books` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_zoho_crm` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_zoho_desk` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_small_business_zoho_projects` status differs: cloud=failed, local-mac=needs_auth
-- mcp `plugin_website_design_uxkin` status differs: cloud=failed, local-mac=needs_auth
+- plugin `security-guidance` versions differ: cloud=2.0.26, local-kais-macbook-air=2.0.27, local-mac=2.0.25
+- mcp `plugin_github_github` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_product_management_amplitude` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_product_management_amplitude_eu` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_product_management_figma` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_product_management_fireflies` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_product_management_intercom` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_product_management_pendo` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_product_management_similarweb` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_productivity_atlassian` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_productivity_clickup` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_productivity_linear` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_resumenext_resume_examples_resumenext_resume_examples` status differs: cloud=failed, local-kais-macbook-air=connected, local-mac=connected
+- mcp `plugin_resumenext_resume_skills_resumenext_resume_skills` status differs: cloud=failed, local-kais-macbook-air=connected, local-mac=connected
+- mcp `plugin_small_business_airwallex` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_apollo_io` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_atlassian` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_canva` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_clay` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_emergent` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_expensify` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_gusto` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_intuit_mailchimp` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_intuit_quickbooks` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_monday_com` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_myob` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_notion` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_paypal` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_ramp` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_ringex_chat` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_shopify` status differs: cloud=failed, local-kais-macbook-air=connected, local-mac=connected
+- mcp `plugin_small_business_slack` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_square` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_stripe` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_tiktok` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_trello` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_wix` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_xero` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_zapier` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_zoho_books` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_zoho_crm` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_zoho_desk` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_small_business_zoho_projects` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `plugin_website_design_uxkin` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
+- mcp `spotify` status differs: local-kais-macbook-air=connected, local-mac=failed
 
 ---
 tune what counts as drift in `parity.config.json` → `ignore` (on this branch).
