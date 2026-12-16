@@ -1,6 +1,6 @@
 # env parity report
 
-_generated 2026-12-16T21:14:40+00:00 from: `cloud` (2026-12-16T21:14:39+00:00, 2.1.350 (Claude Code)), `local-kais-macbook-air` (2026-12-15T22:48:24+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-16T23:22:49+00:00 from: `cloud` (2026-12-16T21:14:39+00:00, 2.1.350 (Claude Code)), `local-kais-macbook-air` (2026-12-16T23:22:48+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
 
 ## ❌ 528 thing(s) missing somewhere
 
@@ -225,7 +225,7 @@ _generated 2026-12-16T21:14:40+00:00 from: `cloud` (2026-12-16T21:14:39+00:00, 2
 | `mcp__freehire_account__apply_job` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__freehire_account__auto_apply_get` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__freehire_account__auto_apply_list` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__freehire_account__auto_apply_review` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__freehire_account__auto_apply_review` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__freehire_account__auto_apply_start` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__freehire_account__call_tool` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__freehire_account__check_jobs_open` | cloud, local-kais-macbook-air | **local-mac** |
@@ -338,9 +338,9 @@ _generated 2026-12-16T21:14:40+00:00 from: `cloud` (2026-12-16T21:14:39+00:00, 2
 | `mcp__indeed__get_job_details` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__indeed__get_resume` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__indeed__search_jobs` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__is_it_legit_by_m8ven__check_brand` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__is_it_legit_by_m8ven__report_experience` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__is_it_legit_by_m8ven__suggest_brand` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__is_it_legit_by_m8ven__check_brand` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__is_it_legit_by_m8ven__report_experience` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__is_it_legit_by_m8ven__suggest_brand` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__memory__memory_append` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__memory__memory_delete` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__memory__memory_list` | cloud | **local-kais-macbook-air, local-mac** |
@@ -462,20 +462,20 @@ _generated 2026-12-16T21:14:40+00:00 from: `cloud` (2026-12-16T21:14:39+00:00, 2
 | `mcp__plugin_small_business_shopify__upload-digital-product-file` | local-kais-macbook-air | **cloud, local-mac** |
 | `mcp__plugin_small_business_shopify__upload_file` | local-kais-macbook-air | **cloud, local-mac** |
 | `mcp__plugin_small_business_shopify__use_skill` | local-kais-macbook-air | **cloud, local-mac** |
-| `mcp__resumemaster__generate_cover_letter` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__get_job` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__get_profile` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__get_resume` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__import_job` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__import_resume` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__list_applications` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__list_resumes` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__match_job` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__prepare_application` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__search_jobs` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__tailor_resume` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__update_application_status` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumemaster__update_profile` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__generate_cover_letter` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__get_job` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__get_profile` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__get_resume` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__import_job` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__import_resume` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__list_applications` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__list_resumes` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__match_job` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__prepare_application` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__search_jobs` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__tailor_resume` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__update_application_status` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__update_profile` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumenext_resume_examples__find_resume_examples` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumenext_resume_examples__list_resume_templates` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumenext_resume_skills__check_resume_skills` | cloud, local-kais-macbook-air | **local-mac** |
