@@ -1,6 +1,6 @@
 # env parity report
 
-_generated 2026-12-15T22:48:25+00:00 from: `cloud` (2026-12-15T21:15:06+00:00, 2.1.348 (Claude Code)), `local-kais-macbook-air` (2026-12-15T22:48:24+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-16T21:14:40+00:00 from: `cloud` (2026-12-16T21:14:39+00:00, 2.1.350 (Claude Code)), `local-kais-macbook-air` (2026-12-15T22:48:24+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
 
 ## ❌ 528 thing(s) missing somewhere
 
@@ -476,10 +476,10 @@ _generated 2026-12-15T22:48:25+00:00 from: `cloud` (2026-12-15T21:15:06+00:00, 2
 | `mcp__resumemaster__tailor_resume` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__resumemaster__update_application_status` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__resumemaster__update_profile` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__resumenext_resume_examples__find_resume_examples` | local-kais-macbook-air | **cloud, local-mac** |
-| `mcp__resumenext_resume_examples__list_resume_templates` | local-kais-macbook-air | **cloud, local-mac** |
-| `mcp__resumenext_resume_skills__check_resume_skills` | local-kais-macbook-air | **cloud, local-mac** |
-| `mcp__resumenext_resume_skills__find_resume_skills` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__resumenext_resume_examples__find_resume_examples` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumenext_resume_examples__list_resume_templates` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumenext_resume_skills__check_resume_skills` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumenext_resume_skills__find_resume_skills` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__slicktrip__add_flight_bucket_list` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__slicktrip__add_hotel_bucket_list` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__slicktrip__booking_options` | cloud, local-kais-macbook-air | **local-mac** |
@@ -565,7 +565,7 @@ _generated 2026-12-15T22:48:25+00:00 from: `cloud` (2026-12-15T21:15:06+00:00, 2
 
 ## ⚠️ heads up
 
-- plugin `security-guidance` versions differ: cloud=2.0.26, local-kais-macbook-air=2.0.27, local-mac=2.0.25
+- plugin `security-guidance` versions differ: cloud=2.0.27, local-kais-macbook-air=2.0.27, local-mac=2.0.25
 - mcp `plugin_github_github` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude_eu` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
