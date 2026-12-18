@@ -1,8 +1,8 @@
 # env parity report
 
-_generated 2026-12-17T21:14:41+00:00 from: `cloud` (2026-12-17T21:14:40+00:00, 2.1.352 (Claude Code)), `local-kais-macbook-air` (2026-12-16T23:22:48+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-18T21:15:10+00:00 from: `cloud` (2026-12-18T21:15:09+00:00, 2.1.353 (Claude Code)), `local-kais-macbook-air` (2026-12-16T23:22:48+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
 
-## ❌ 554 thing(s) missing somewhere
+## ❌ 556 thing(s) missing somewhere
 
 
 ### plugins
@@ -461,6 +461,7 @@ _generated 2026-12-17T21:14:41+00:00 from: `cloud` (2026-12-17T21:14:40+00:00, 2
 | `mcp__plugin_small_business_shopify__upload-digital-product-file` | local-kais-macbook-air | **cloud, local-mac** |
 | `mcp__plugin_small_business_shopify__upload_file` | local-kais-macbook-air | **cloud, local-mac** |
 | `mcp__plugin_small_business_shopify__use_skill` | local-kais-macbook-air | **cloud, local-mac** |
+| `mcp__resumemaster__delete_resume` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__resumemaster__generate_cover_letter` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumemaster__get_job` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumemaster__get_profile` | cloud, local-kais-macbook-air | **local-mac** |
@@ -475,6 +476,7 @@ _generated 2026-12-17T21:14:41+00:00 from: `cloud` (2026-12-17T21:14:40+00:00, 2
 | `mcp__resumemaster__tailor_resume` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumemaster__update_application_status` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumemaster__update_profile` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__resumemaster__update_resume` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__resumenext_resume_examples__find_resume_examples` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumenext_resume_examples__list_resume_templates` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumenext_resume_skills__check_resume_skills` | cloud, local-kais-macbook-air | **local-mac** |
@@ -637,6 +639,7 @@ _generated 2026-12-17T21:14:41+00:00 from: `cloud` (2026-12-17T21:14:40+00:00, 2
 - mcp `plugin_small_business_zoho_projects` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `plugin_website_design_uxkin` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `spotify` status differs: local-kais-macbook-air=connected, local-mac=failed
+- snapshot `local-mac` is 3 days old — its scheduled run may be broken
 
 ---
 tune what counts as drift in `parity.config.json` → `ignore` (on this branch).
