@@ -1,6 +1,6 @@
 # env parity report
 
-_generated 2026-12-19T21:14:36+00:00 from: `cloud` (2026-12-19T21:14:35+00:00, 2.1.353 (Claude Code)), `local-kais-macbook-air` (2026-12-16T23:22:48+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-20T21:14:38+00:00 from: `cloud` (2026-12-20T21:14:37+00:00, 2.1.353 (Claude Code)), `local-kais-macbook-air` (2026-12-16T23:22:48+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
 
 ## ❌ 556 thing(s) missing somewhere
 
@@ -220,7 +220,7 @@ _generated 2026-12-19T21:14:36+00:00 from: `cloud` (2026-12-19T21:14:35+00:00, 2
 | `mcp__coursera__list_enterprise_organizations` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__coursera__search_courses` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__coursera__search_hands_on_learning` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__coursera__search_videos_widget` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__coursera__search_videos` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__freehire_account__add_cv` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__freehire_account__apply_job` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__freehire_account__auto_apply_get` | cloud, local-kais-macbook-air | **local-mac** |
@@ -639,7 +639,8 @@ _generated 2026-12-19T21:14:36+00:00 from: `cloud` (2026-12-19T21:14:35+00:00, 2
 - mcp `plugin_small_business_zoho_projects` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `plugin_website_design_uxkin` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `spotify` status differs: local-kais-macbook-air=connected, local-mac=failed
-- snapshot `local-mac` is 4 days old — its scheduled run may be broken
+- snapshot `local-kais-macbook-air` is 3 days old — its scheduled run may be broken
+- snapshot `local-mac` is 5 days old — its scheduled run may be broken
 
 ---
 tune what counts as drift in `parity.config.json` → `ignore` (on this branch).
