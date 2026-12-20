@@ -1,6 +1,6 @@
 # env parity report
 
-_generated 2026-12-20T21:14:38+00:00 from: `cloud` (2026-12-20T21:14:37+00:00, 2.1.353 (Claude Code)), `local-kais-macbook-air` (2026-12-16T23:22:48+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-20T22:51:51+00:00 from: `cloud` (2026-12-20T21:14:37+00:00, 2.1.353 (Claude Code)), `local-kais-macbook-air` (2026-12-20T22:51:49+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
 
 ## ❌ 556 thing(s) missing somewhere
 
@@ -461,7 +461,7 @@ _generated 2026-12-20T21:14:38+00:00 from: `cloud` (2026-12-20T21:14:37+00:00, 2
 | `mcp__plugin_small_business_shopify__upload-digital-product-file` | local-kais-macbook-air | **cloud, local-mac** |
 | `mcp__plugin_small_business_shopify__upload_file` | local-kais-macbook-air | **cloud, local-mac** |
 | `mcp__plugin_small_business_shopify__use_skill` | local-kais-macbook-air | **cloud, local-mac** |
-| `mcp__resumemaster__delete_resume` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__delete_resume` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumemaster__generate_cover_letter` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumemaster__get_job` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumemaster__get_profile` | cloud, local-kais-macbook-air | **local-mac** |
@@ -476,7 +476,7 @@ _generated 2026-12-20T21:14:38+00:00 from: `cloud` (2026-12-20T21:14:37+00:00, 2
 | `mcp__resumemaster__tailor_resume` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumemaster__update_application_status` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumemaster__update_profile` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__resumemaster__update_resume` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__resumemaster__update_resume` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumenext_resume_examples__find_resume_examples` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumenext_resume_examples__list_resume_templates` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__resumenext_resume_skills__check_resume_skills` | cloud, local-kais-macbook-air | **local-mac** |
@@ -509,38 +509,38 @@ _generated 2026-12-20T21:14:38+00:00 from: `cloud` (2026-12-20T21:14:37+00:00, 2
 | `mcp__slicktrip__watch_details` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__slicktrip__watch_list` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__slicktrip__watch_stop` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__spotify__add_playlist_items` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__add_to_queue` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__clear_queue` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__clear_sleep_timer` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__create_playlist` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__spotify__add_playlist_items` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__add_to_queue` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__clear_queue` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__clear_sleep_timer` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__create_playlist` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__spotify__generate_playlist` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__spotify__get_collection_items` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__spotify__get_collection_items` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__spotify__get_currently_playing` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__spotify__get_devices` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__get_entity` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__get_playback_state` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__get_queue` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__pause_playback` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__query_catalog` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__spotify__get_devices` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__get_entity` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__get_playback_state` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__get_queue` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__pause_playback` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__query_catalog` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__spotify__remove_from_library` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__spotify__remove_from_queue` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__remove_playlist_items` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__reorder_playlist_items` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__resume_playback` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__spotify__remove_from_queue` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__remove_playlist_items` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__reorder_playlist_items` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__resume_playback` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__spotify__save_to_library` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__spotify__search` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__spotify__seek_to_position` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__set_playlist_items_speed` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__set_repeat` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__set_shuffle` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__set_sleep_timer` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__set_volume` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__skip_to_next` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__skip_to_previous` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__start_playback` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__transfer_playback` | cloud | **local-kais-macbook-air, local-mac** |
-| `mcp__spotify__update_playlist_details` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__spotify__seek_to_position` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__set_playlist_items_speed` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__set_repeat` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__set_shuffle` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__set_sleep_timer` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__set_volume` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__skip_to_next` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__skip_to_previous` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__start_playback` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__transfer_playback` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__spotify__update_playlist_details` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__taste_engine__add_brand_source` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__taste_engine__create_brand` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__taste_engine__extract_brand_asset` | cloud, local-kais-macbook-air | **local-mac** |
@@ -594,7 +594,7 @@ _generated 2026-12-20T21:14:38+00:00 from: `cloud` (2026-12-20T21:14:37+00:00, 2
 ## ⚠️ heads up
 
 - plugin `security-guidance` versions differ: cloud=2.0.27, local-kais-macbook-air=2.0.27, local-mac=2.0.25
-- plugin `small-business` versions differ: cloud=1.35.4, local-kais-macbook-air=1.35.3, local-mac=1.35.3
+- plugin `small-business` versions differ: cloud=1.35.4, local-kais-macbook-air=1.35.4, local-mac=1.35.3
 - mcp `plugin_github_github` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `plugin_product_management_amplitude_eu` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
@@ -639,7 +639,6 @@ _generated 2026-12-20T21:14:38+00:00 from: `cloud` (2026-12-20T21:14:37+00:00, 2
 - mcp `plugin_small_business_zoho_projects` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `plugin_website_design_uxkin` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `spotify` status differs: local-kais-macbook-air=connected, local-mac=failed
-- snapshot `local-kais-macbook-air` is 3 days old — its scheduled run may be broken
 - snapshot `local-mac` is 5 days old — its scheduled run may be broken
 
 ---
