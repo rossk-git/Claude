@@ -326,7 +326,7 @@
     },
     "tripadvisor": {
       "raw_name": "claude.ai Tripadvisor",
-      "status": "connected"
+      "status": "failed"
     },
     "uber": {
       "raw_name": "claude.ai Uber",
@@ -709,7 +709,7 @@
     "world-roleplay:world-roleplay",
     "xlsx"
   ],
-  "taken_at": "2026-12-20T22:51:49+00:00",
+  "taken_at": "2026-12-22T23:33:02+00:00",
   "tools": [
     "Agent",
     "Bash",
@@ -1046,9 +1046,6 @@
     "mcp__taste_engine__verify_brand_adherence",
     "mcp__tldraw__exec",
     "mcp__tldraw__search",
-    "mcp__tripadvisor__compare_hotels",
-    "mcp__tripadvisor__hotel_details",
-    "mcp__tripadvisor__search_hotels",
     "mcp__uber__get_estimates_between_two_locations_claude",
     "mcp__uber_eats__publish_analytics",
     "mcp__uber_eats__search",

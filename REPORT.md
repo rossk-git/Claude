@@ -1,6 +1,6 @@
 # env parity report
 
-_generated 2026-12-22T21:14:30+00:00 from: `cloud` (2026-12-22T21:14:29+00:00, 2.1.356 (Claude Code)), `local-kais-macbook-air` (2026-12-20T22:51:49+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-22T23:33:03+00:00 from: `cloud` (2026-12-22T21:14:29+00:00, 2.1.356 (Claude Code)), `local-kais-macbook-air` (2026-12-22T23:33:02+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
 
 ## ❌ 556 thing(s) missing somewhere
 
@@ -565,9 +565,9 @@ _generated 2026-12-22T21:14:30+00:00 from: `cloud` (2026-12-22T21:14:29+00:00, 2
 | `mcp__taste_engine__verify_brand_adherence` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__tldraw__exec` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__tldraw__search` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__tripadvisor__compare_hotels` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__tripadvisor__hotel_details` | cloud, local-kais-macbook-air | **local-mac** |
-| `mcp__tripadvisor__search_hotels` | cloud, local-kais-macbook-air | **local-mac** |
+| `mcp__tripadvisor__compare_hotels` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__tripadvisor__hotel_details` | cloud | **local-kais-macbook-air, local-mac** |
+| `mcp__tripadvisor__search_hotels` | cloud | **local-kais-macbook-air, local-mac** |
 | `mcp__uber__get_estimates_between_two_locations_claude` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__uber_eats__publish_analytics` | cloud, local-kais-macbook-air | **local-mac** |
 | `mcp__uber_eats__search` | cloud, local-kais-macbook-air | **local-mac** |
@@ -639,7 +639,8 @@ _generated 2026-12-22T21:14:30+00:00 from: `cloud` (2026-12-22T21:14:29+00:00, 2
 - mcp `plugin_small_business_zoho_projects` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `plugin_website_design_uxkin` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `spotify` status differs: local-kais-macbook-air=connected, local-mac=failed
-- snapshot `local-mac` is 7 days old — its scheduled run may be broken
+- mcp `tripadvisor` status differs: local-kais-macbook-air=failed, local-mac=connected
+- snapshot `local-mac` is 8 days old — its scheduled run may be broken
 
 ---
 tune what counts as drift in `parity.config.json` → `ignore` (on this branch).
