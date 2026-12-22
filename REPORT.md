@@ -1,6 +1,6 @@
 # env parity report
 
-_generated 2026-12-21T21:14:37+00:00 from: `cloud` (2026-12-21T21:14:36+00:00, 2.1.354 (Claude Code)), `local-kais-macbook-air` (2026-12-20T22:51:49+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-22T21:14:30+00:00 from: `cloud` (2026-12-22T21:14:29+00:00, 2.1.356 (Claude Code)), `local-kais-macbook-air` (2026-12-20T22:51:49+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
 
 ## ❌ 556 thing(s) missing somewhere
 
@@ -639,7 +639,7 @@ _generated 2026-12-21T21:14:37+00:00 from: `cloud` (2026-12-21T21:14:36+00:00, 2
 - mcp `plugin_small_business_zoho_projects` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `plugin_website_design_uxkin` status differs: cloud=failed, local-kais-macbook-air=needs_auth, local-mac=needs_auth
 - mcp `spotify` status differs: local-kais-macbook-air=connected, local-mac=failed
-- snapshot `local-mac` is 6 days old — its scheduled run may be broken
+- snapshot `local-mac` is 7 days old — its scheduled run may be broken
 
 ---
 tune what counts as drift in `parity.config.json` → `ignore` (on this branch).
