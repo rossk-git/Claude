@@ -1,6 +1,6 @@
 # env parity report
 
-_generated 2026-12-22T23:33:03+00:00 from: `cloud` (2026-12-22T21:14:29+00:00, 2.1.356 (Claude Code)), `local-kais-macbook-air` (2026-12-22T23:33:02+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
+_generated 2026-12-23T21:14:25+00:00 from: `cloud` (2026-12-23T21:14:24+00:00, 2.1.357 (Claude Code)), `local-kais-macbook-air` (2026-12-22T23:33:02+00:00, 2.1.345 (Claude Code)), `local-mac` (2026-12-14T22:54:58+00:00, 2.1.345 (Claude Code))_
 
 ## ❌ 556 thing(s) missing somewhere
 
